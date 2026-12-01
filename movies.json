@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "slug": "01-captain-america-the-first-avenger",
+    "title": "Captain America: The First Avenger",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 4m",
+    "source": "https://marvelwatchlist.com/movies/captain-america-the-first-avenger/",
+    "poster": "assets/posters/image1.webp"
+  },
+  {
+    "id": 2,
+    "slug": "02-marvel-one-shot-agent-carter",
+    "title": "Marvel One-Shot: Agent Carter",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 15m",
+    "source": "https://marvelwatchlist.com/movies/marvel-one-shot-agent-carter/",
+    "poster": "assets/posters/image2.webp"
+  },
+  {
+    "id": 3,
+    "slug": "03-agent-carter-season-1",
+    "title": "Agent Carter (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "5h 34m",
+    "source": "https://marvelwatchlist.com/movies/agent-carter-season-1/",
+    "poster": "assets/posters/image3.webp"
+  },
+  {
+    "id": 4,
+    "slug": "04-agent-carter-season-2",
+    "title": "Agent Carter (Season 2)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "7h 5m",
+    "source": "https://marvelwatchlist.com/movies/agent-carter-season-2/",
+    "poster": "assets/posters/image3.webp"
+  },
+  {
+    "id": 5,
+    "slug": "05-captain-marvel",
+    "title": "Captain Marvel",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 4m",
+    "source": "https://marvelwatchlist.com/movies/captain-marvel/",
+    "poster": "assets/posters/image4.webp"
+  },
+  {
+    "id": 6,
+    "slug": "06-x-men-first-class",
+    "title": "X-Men: First Class",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 12m",
+    "source": "https://marvelwatchlist.com/movies/x-men-first-class/",
+    "poster": "assets/posters/image5.webp"
+  },
+  {
+    "id": 7,
+    "slug": "07-x-men-origins-wolverine",
+    "title": "X-Men Origins: Wolverine",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 47m",
+    "source": "https://marvelwatchlist.com/movies/x-men-origins-wolverine/",
+    "poster": "assets/posters/image6.webp"
+  },
+  {
+    "id": 8,
+    "slug": "08-x-men",
+    "title": "X-Men",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 44m",
+    "source": "https://marvelwatchlist.com/movies/x-men/",
+    "poster": "assets/posters/image7.webp"
+  },
+  {
+    "id": 9,
+    "slug": "09-x2-x-men-united",
+    "title": "X2: X-Men United",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 14m",
+    "source": "https://marvelwatchlist.com/movies/x2-x-men-united/",
+    "poster": "assets/posters/image8.webp"
+  },
+  {
+    "id": 10,
+    "slug": "10-x-men-the-last-stand",
+    "title": "X-Men: The Last Stand",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 44m",
+    "source": "https://marvelwatchlist.com/movies/x-men-the-last-stand/",
+    "poster": "assets/posters/image9.webp"
+  },
+  {
+    "id": 11,
+    "slug": "11-the-wolverine",
+    "title": "The Wolverine",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 6m",
+    "source": "https://marvelwatchlist.com/movies/the-wolverine/",
+    "poster": "assets/posters/image10.webp"
+  },
+  {
+    "id": 12,
+    "slug": "12-x-men-days-of-future-past",
+    "title": "X-Men: Days of Future Past",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 11m",
+    "source": "https://marvelwatchlist.com/movies/x-men-days-of-future-past/",
+    "poster": "assets/posters/image11.webp"
+  },
+  {
+    "id": 13,
+    "slug": "13-x-men-apocalypse",
+    "title": "X-Men: Apocalypse",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 24m",
+    "source": "https://marvelwatchlist.com/movies/x-men-apocalypse/",
+    "poster": "assets/posters/image12.webp"
+  },
+  {
+    "id": 14,
+    "slug": "14-dark-phoenix",
+    "title": "Dark Phoenix",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 54m",
+    "source": "https://marvelwatchlist.com/movies/dark-phoenix/",
+    "poster": "assets/posters/image13.webp"
+  },
+  {
+    "id": 15,
+    "slug": "15-iron-man",
+    "title": "Iron Man",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 6m",
+    "source": "https://marvelwatchlist.com/movies/iron-man/",
+    "poster": "assets/posters/image14.webp"
+  },
+  {
+    "id": 16,
+    "slug": "16-iron-man-2",
+    "title": "Iron Man 2",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 4m",
+    "source": "https://marvelwatchlist.com/movies/iron-man-2/",
+    "poster": "assets/posters/image15.webp"
+  },
+  {
+    "id": 17,
+    "slug": "17-the-incredible-hulk",
+    "title": "The Incredible Hulk",
+    "type": "Film",
+    "platform": "Prime",
+    "duration": "1h 52m",
+    "source": "https://marvelwatchlist.com/movies/the-incredible-hulk/",
+    "poster": "assets/posters/image16.webp"
+  },
+  {
+    "id": 18,
+    "slug": "18-iron-man-2-post-credit-scene",
+    "title": "Iron Man 2 (Post-Credit Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/iron-man-2-post-credit-scene/",
+    "poster": "assets/posters/image17.webp"
+  },
+  {
+    "id": 19,
+    "slug": "19-thor",
+    "title": "Thor",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 55m",
+    "source": "https://marvelwatchlist.com/movies/thor/",
+    "poster": "assets/posters/image18.webp"
+  },
+  {
+    "id": 20,
+    "slug": "20-captain-america-the-first-avenger-credits",
+    "title": "Captain America: The First Avenger (Credits)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/captain-america-the-first-avenger-credits/",
+    "poster": "assets/posters/image19.webp"
+  },
+  {
+    "id": 21,
+    "slug": "21-thor-post-credit-scene",
+    "title": "Thor (Post-Credit Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/thor-post-credit-scene/",
+    "poster": "assets/posters/image20.webp"
+  },
+  {
+    "id": 22,
+    "slug": "22-the-avengers",
+    "title": "The Avengers",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 23m",
+    "source": "https://marvelwatchlist.com/movies/the-avengers/",
+    "poster": "assets/posters/image21.webp"
+  },
+  {
+    "id": 23,
+    "slug": "23-iron-man-3",
+    "title": "Iron Man 3",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 10m",
+    "source": "https://marvelwatchlist.com/movies/iron-man-3/",
+    "poster": "assets/posters/image22.webp"
+  },
+  {
+    "id": 24,
+    "slug": "24-thor-the-dark-world",
+    "title": "Thor: The Dark World",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 52m",
+    "source": "https://marvelwatchlist.com/movies/thor-the-dark-world/",
+    "poster": "assets/posters/image23.webp"
+  },
+  {
+    "id": 25,
+    "slug": "25-captain-america-the-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 16 m",
+    "source": "https://marvelwatchlist.com/movies/captain-america-the-winter-soldier/",
+    "poster": "assets/posters/image24.webp"
+  },
+  {
+    "id": 26,
+    "slug": "26-guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 1m",
+    "source": "https://marvelwatchlist.com/movies/guardians-of-the-galaxy/",
+    "poster": "assets/posters/image25.webp"
+  },
+  {
+    "id": 27,
+    "slug": "27-guardians-of-the-galaxy-vol-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 16m",
+    "source": "https://marvelwatchlist.com/movies/guardians-of-the-galaxy-vol-2/",
+    "poster": "assets/posters/image26.webp"
+  },
+  {
+    "id": 28,
+    "slug": "28-avengers-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 21m",
+    "source": "https://marvelwatchlist.com/movies/avengers-age-of-ultron/",
+    "poster": "assets/posters/image27.webp"
+  },
+  {
+    "id": 29,
+    "slug": "29-ant-man",
+    "title": "Ant-Man",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 57m",
+    "source": "https://marvelwatchlist.com/movies/ant-man/",
+    "poster": "assets/posters/image28.webp"
+  },
+  {
+    "id": 30,
+    "slug": "30-captain-america-civil-war",
+    "title": "Captain America: Civil War",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 27m",
+    "source": "https://marvelwatchlist.com/movies/captain-america-civil-war/",
+    "poster": "assets/posters/image29.webp"
+  },
+  {
+    "id": 31,
+    "slug": "31-team-thor",
+    "title": "Team Thor",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 4m",
+    "source": "https://marvelwatchlist.com/movies/team-thor/",
+    "poster": "assets/posters/image30.webp"
+  },
+  {
+    "id": 32,
+    "slug": "32-team-thor-part-2",
+    "title": "Team Thor: Part 2",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/team-thor-part-2/",
+    "poster": "assets/posters/image31.webp"
+  },
+  {
+    "id": 33,
+    "slug": "33-black-widow",
+    "title": "Black Widow",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 14m",
+    "source": "https://marvelwatchlist.com/movies/black-widow/",
+    "poster": "assets/posters/image32.webp"
+  },
+  {
+    "id": 34,
+    "slug": "34-black-panther",
+    "title": "Black Panther",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 14m",
+    "source": "https://marvelwatchlist.com/movies/black-panther/",
+    "poster": "assets/posters/image33.webp"
+  },
+  {
+    "id": 35,
+    "slug": "35-spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 13m",
+    "source": "https://marvelwatchlist.com/movies/spider-man-homecoming/",
+    "poster": "assets/posters/image34.webp"
+  },
+  {
+    "id": 36,
+    "slug": "36-doctor-strange",
+    "title": "Doctor Strange",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 55m",
+    "source": "https://marvelwatchlist.com/movies/doctor-strange/",
+    "poster": "assets/posters/image35.webp"
+  },
+  {
+    "id": 37,
+    "slug": "37-deadpool",
+    "title": "Deadpool",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 48 m",
+    "source": "https://marvelwatchlist.com/movies/deadpool/",
+    "poster": "assets/posters/image36.webp"
+  },
+  {
+    "id": 38,
+    "slug": "38-logan",
+    "title": "Logan",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 17m",
+    "source": "https://marvelwatchlist.com/movies/logan/",
+    "poster": "assets/posters/image37.webp"
+  },
+  {
+    "id": 39,
+    "slug": "39-deadpool-2",
+    "title": "Deadpool 2",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 59m",
+    "source": "https://marvelwatchlist.com/movies/deadpool-2/",
+    "poster": "assets/posters/image38.webp"
+  },
+  {
+    "id": 40,
+    "slug": "40-thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 10m",
+    "source": "https://marvelwatchlist.com/movies/thor-ragnarok/",
+    "poster": "assets/posters/image39.webp"
+  },
+  {
+    "id": 41,
+    "slug": "41-team-darryl",
+    "title": "Team Darryl",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 4m",
+    "source": "https://marvelwatchlist.com/movies/team-darryl/",
+    "poster": "assets/posters/image40.webp"
+  },
+  {
+    "id": 42,
+    "slug": "42-ant-man-and-the-wasp",
+    "title": "Ant-Man and the Wasp",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 58m",
+    "source": "https://marvelwatchlist.com/movies/ant-man-and-the-wasp/",
+    "poster": "assets/posters/image41.webp"
+  },
+  {
+    "id": 43,
+    "slug": "43-thor-ragnarok-mid-credits-scene",
+    "title": "Thor: Ragnarok (Mid-Credits Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 1m",
+    "source": "https://marvelwatchlist.com/movies/thor-ragnarok-mid-credits-scene/",
+    "poster": "assets/posters/image42.webp"
+  },
+  {
+    "id": 44,
+    "slug": "44-avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 29m",
+    "source": "https://marvelwatchlist.com/movies/avengers-infinity-war/",
+    "poster": "assets/posters/image43.webp"
+  },
+  {
+    "id": 45,
+    "slug": "45-ant-man-and-the-wasp-all-credits",
+    "title": "Ant-Man & The Wasp (All Credits)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 3m",
+    "source": "https://marvelwatchlist.com/movies/ant-man-the-wasp-all-credits/",
+    "poster": "assets/posters/image44.webp"
+  },
+  {
+    "id": 46,
+    "slug": "46-avengers-infinity-war-post-credits-scene",
+    "title": "Avengers: Infinity War (Post-Credits Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 1m",
+    "source": "https://marvelwatchlist.com/movies/avengers-infinity-war-post-credits-scene/",
+    "poster": "assets/posters/image45.webp"
+  },
+  {
+    "id": 47,
+    "slug": "47-captain-marvel-post-credits-scene",
+    "title": "Captain Marvel (Post-Credits Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/captain-marvel-post-credits-scene/",
+    "poster": "assets/posters/image4.webp"
+  },
+  {
+    "id": 48,
+    "slug": "48-avengers-endgame",
+    "title": "Avengers: Endgame",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "3h 2m",
+    "source": "https://marvelwatchlist.com/movies/avengers-endgame/",
+    "poster": "assets/posters/image46.webp"
+  },
+  {
+    "id": 49,
+    "slug": "49-avengers-endgame-encore",
+    "title": "Avengers: Endgame Encore",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "3h 5m",
+    "source": "https://marvelwatchlist.com/movies/avengers-endgame-encore/",
+    "poster": "assets/posters/image47.webp"
+  },
+  {
+    "id": 50,
+    "slug": "50-wandavision-season-1",
+    "title": "WandaVision (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "5h 22m",
+    "source": "https://marvelwatchlist.com/movies/wandavision-season-1/",
+    "poster": "assets/posters/image48.webp"
+  },
+  {
+    "id": 51,
+    "slug": "51-wandavision-ep-9-mid-credit-scene",
+    "title": "WandaVision (Ep 9 Mid-Credit Scene)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "0h 2m",
+    "source": "https://marvelwatchlist.com/movies/wandavision-ep-9-mid-credit-scene/",
+    "poster": "assets/posters/image48.webp"
+  },
+  {
+    "id": 52,
+    "slug": "52-the-falcon-and-the-winter-soldier-season-1",
+    "title": "The Falcon and the Winter Soldier (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "5h 2m",
+    "source": "https://marvelwatchlist.com/movies/the-falcon-and-the-winter-soldier-season-1/",
+    "poster": "assets/posters/image49.webp"
+  },
+  {
+    "id": 53,
+    "slug": "53-loki-season-1",
+    "title": "Loki (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "4h 46m",
+    "source": "https://marvelwatchlist.com/movies/loki-season-1/",
+    "poster": "assets/posters/image50.webp"
+  },
+  {
+    "id": 54,
+    "slug": "54-peter-s-to-do-list",
+    "title": "Peter's To-Do List",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 4m",
+    "source": "https://marvelwatchlist.com/movies/peter-s-to-do-list/",
+    "poster": "assets/posters/image51.webp"
+  },
+  {
+    "id": 55,
+    "slug": "55-spider-man-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 9m",
+    "source": "https://marvelwatchlist.com/movies/spider-man-far-from-home/",
+    "poster": "assets/posters/image52.webp"
+  },
+  {
+    "id": 56,
+    "slug": "56-black-widow-post-credit-scene",
+    "title": "Black Widow (Post-Credit Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 3m",
+    "source": "https://marvelwatchlist.com/movies/black-widow-post-credit-scene/",
+    "poster": "assets/posters/image53.webp"
+  },
+  {
+    "id": 57,
+    "slug": "57-hawkeye-season-1",
+    "title": "Hawkeye (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "4h 39m",
+    "source": "https://marvelwatchlist.com/movies/hawkeye-season-1/",
+    "poster": "assets/posters/image54.webp"
+  },
+  {
+    "id": 58,
+    "slug": "58-shang-chi-and-the-legend-of-the-ten-rings",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 12m",
+    "source": "https://marvelwatchlist.com/movies/shang-chi-and-the-legend-of-the-ten-rings/",
+    "poster": "assets/posters/image55.webp"
+  },
+  {
+    "id": 59,
+    "slug": "59-spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 28m",
+    "source": "https://marvelwatchlist.com/movies/spider-man-no-way-home/",
+    "poster": "assets/posters/image56.webp"
+  },
+  {
+    "id": 60,
+    "slug": "60-doctor-strange-in-the-multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 6m",
+    "source": "https://marvelwatchlist.com/movies/doctor-strange-multiverse-of-madness/",
+    "poster": "assets/posters/image57.webp"
+  },
+  {
+    "id": 61,
+    "slug": "61-ms-marvel-season-1",
+    "title": "Ms. Marvel (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "4h 13m",
+    "source": "https://marvelwatchlist.com/movies/ms-marvel-season-1/",
+    "poster": "assets/posters/image58.webp"
+  },
+  {
+    "id": 62,
+    "slug": "62-thor-love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 59m",
+    "source": "https://marvelwatchlist.com/movies/thor-love-and-thunder/",
+    "poster": "assets/posters/image59.webp"
+  },
+  {
+    "id": 63,
+    "slug": "63-black-panther-wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 41m",
+    "source": "https://marvelwatchlist.com/movies/black-panther-wakanda-forever/",
+    "poster": "assets/posters/image60.webp"
+  },
+  {
+    "id": 64,
+    "slug": "64-ant-man-and-the-wasp-quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 4m",
+    "source": "https://marvelwatchlist.com/movies/ant-man-and-the-wasp-quantumania/",
+    "poster": "assets/posters/image61.webp"
+  },
+  {
+    "id": 65,
+    "slug": "65-the-marvels",
+    "title": "The Marvels",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 45m",
+    "source": "https://marvelwatchlist.com/movies/the-marvels/",
+    "poster": "assets/posters/image62.webp"
+  },
+  {
+    "id": 66,
+    "slug": "66-loki-season-2",
+    "title": "Loki (Season 2)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "4h 57m",
+    "source": "https://marvelwatchlist.com/movies/loki-season-2/",
+    "poster": "assets/posters/image50.webp"
+  },
+  {
+    "id": 67,
+    "slug": "67-deadpool-and-wolverine",
+    "title": "Deadpool & Wolverine",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 8m",
+    "source": "https://marvelwatchlist.com/movies/deadpool-wolverine/",
+    "poster": "assets/posters/image63.webp"
+  },
+  {
+    "id": 68,
+    "slug": "68-agatha-all-along-season-1",
+    "title": "Agatha All Along (Season 1)",
+    "type": "Serie",
+    "platform": "Disney+",
+    "duration": "6h 19m",
+    "source": "https://marvelwatchlist.com/movies/agatha-all-along-season-1/",
+    "poster": "assets/posters/image64.webp"
+  },
+  {
+    "id": 69,
+    "slug": "69-captain-america-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "1h 58m",
+    "source": "https://marvelwatchlist.com/movies/captain-america-brave-new-world/",
+    "poster": "assets/posters/image65.webp"
+  },
+  {
+    "id": 70,
+    "slug": "70-thunderbolts",
+    "title": "Thunderbolts*",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 7m",
+    "source": "https://marvelwatchlist.com/movies/thunderbolts/",
+    "poster": "assets/posters/image66.webp"
+  },
+  {
+    "id": 71,
+    "slug": "71-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "type": "Film",
+    "platform": "Prime",
+    "duration": "2h 10m",
+    "source": "https://marvelwatchlist.com/movies/spider-man-brand-new-day/",
+    "poster": "assets/posters/image67.webp"
+  },
+  {
+    "id": 72,
+    "slug": "72-visionquest-season-1",
+    "title": "VisionQuest (Season 1)",
+    "type": "Serie",
+    "platform": "Prime",
+    "duration": "6h 0m",
+    "source": "https://marvelwatchlist.com/movies/visionquest-season-1/",
+    "poster": "assets/posters/image68.webp"
+  },
+  {
+    "id": 73,
+    "slug": "73-the-fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "2h 10m",
+    "source": "https://marvelwatchlist.com/movies/the-fantastic-four-first-steps/",
+    "poster": "assets/posters/image69.webp"
+  },
+  {
+    "id": 74,
+    "slug": "74-avengers-endgame-encore-new-scenes",
+    "title": "Avengers: Endgame Encore (New Scenes)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 5m",
+    "source": "https://marvelwatchlist.com/movies/avengers-endgame-encore-new-scenes/",
+    "poster": "assets/posters/image70.webp"
+  },
+  {
+    "id": 75,
+    "slug": "75-thunderbolts-post-credits-scene",
+    "title": "Thunderbolts* (Post-Credits Scene)",
+    "type": "Film",
+    "platform": "Disney+",
+    "duration": "0h 3m",
+    "source": "https://marvelwatchlist.com/movies/thunderbolts-post-credits-scene/",
+    "poster": "assets/posters/image71.webp"
+  }
+]
