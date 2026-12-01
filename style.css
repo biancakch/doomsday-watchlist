@@ -190,3 +190,23 @@ noscript { display: block; padding: 2rem; text-align: center; background: var(--
     margin-top: 5px;
     text-align: center;
 }
+
+@media (max-width: 768px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .detail-poster-wrap {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .detail-poster {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+}
