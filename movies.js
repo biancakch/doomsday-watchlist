@@ -24,11 +24,11 @@ window.MOVIES = [
     "duration": "0h 15m",
     "source": "https://marvelwatchlist.com/movies/marvel-one-shot-agent-carter/",
     "poster": "assets/posters/image2.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Agentin Peggy Carter wird auf einen Schreibtischjob versetzt und ist frustriert über die sexistische Geringschätzung ihrer Position im SSR durch ihren männlichen Chef und ihre Kollegen. Als sie eines Nachts Überstunden machen muss, erhält Carter die Meldung, dass der Schurke Zodiac gesichtet wurde, und beschließt, die Sache selbst in die Hand zu nehmen.",
+    "watchNote": "Short film",
+    "notice": "Fun post-WWII Peggy short. No story payoff beyond the main film.",
+    "mcuImportance": "Der Kurzfilm, in dem Peggy Carter am selben Tag wie die Schlacht um New York eine Mission bewältigt, ist der direkte Vorläufer der Fernsehserie „Agent Carter“ – der Machbarkeitsnachweis, der zeigte, dass die Figur ihre eigene Geschichte tragen konnte. Mit seinen zwölf Minuten ist er straffer und fokussierter als viele der darauf folgenden Episoden der Fernsehserie, und Hayley Atwells Darstellung überzeugt überzeugender als jedes Pitch-Dokument.",
+    "mcuPlacement": "Der Marvel One-Shot „Agent Carter“ spielt im Jahr 1946 und steht an Position 2 von 140 in der chronologischen Reihenfolge des MCU. Er ist optional – man kann ihn überspringen, ohne die Haupthandlung zu verpassen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -40,11 +40,11 @@ window.MOVIES = [
     "duration": "5h 34m",
     "source": "https://marvelwatchlist.com/movies/agent-carter-season-1/",
     "poster": "assets/posters/image3.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Es ist 1946, und der Frieden hat Peggy Carter schwer getroffen. Nach der Rückkehr der Männer aus dem Krieg gerät sie ins Abseits. Als Mitarbeiterin der geheimen SSR (Strategic Scientific Reserve) muss Peggy Verwaltungsarbeit und geheime Missionen für Howard Stark unter einen Hut bringen und gleichzeitig versuchen, sich nach dem Verlust ihrer großen Liebe Steve Rogers als alleinstehende Frau in Amerika zurechtzufinden.",
+    "watchNote": "1946",
+    "notice": "Peggy baut das SSR zu dem aus, was später SHIELD wird. Unterhaltsamer Spionagethriller – kein Handlungsstrang führt zum Weltuntergang.",
+    "mcuImportance": "Die Peggy-Carter-Serie ist die beste historische Produktion des MCU. Angesiedelt im New York der Nachkriegszeit, erkundet sie, was die fähigste weibliche Figur des Franchise tut, als die von den Männern, denen sie diente, geschaffenen Institutionen ihr die berufliche Anerkennung verweigern. Die erste Staffel ist straffer und fokussierter produziert; die Verlegung der Handlung nach Los Angeles in der zweiten Staffel erweitert zwar den Horizont, schwächt aber die spezifische, historisch-feministische Spannung ab, die der ersten Staffel ihren Reiz verlieh. Die Absetzung der Serie vor dem Abschluss ihrer Handlungsstränge bleibt eine der frustrierendsten unvollendeten Produktionen des Franchise.",
+    "mcuPlacement": "Agent Carter (Staffel 1) spielt im Jahr 1946 und steht an Position 3 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Staffel ist empfehlenswert – man kann sie zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken in die folgenden Episoden hinein."
   },
 
   {
@@ -56,11 +56,11 @@ window.MOVIES = [
     "duration": "7h 5m",
     "source": "https://marvelwatchlist.com/movies/agent-carter-season-2/",
     "poster": "assets/posters/image3.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Es ist 1946, und der Frieden hat Peggy Carter schwer getroffen. Nach der Rückkehr der Männer aus dem Krieg gerät sie ins Abseits. Als Mitarbeiterin der geheimen SSR (Strategic Scientific Reserve) muss Peggy Verwaltungsarbeit und geheime Missionen für Howard Stark unter einen Hut bringen und gleichzeitig versuchen, sich nach dem Verlust ihrer großen Liebe Steve Rogers als alleinstehende Frau in Amerika zurechtzufinden.",
+    "watchNote": "1947 Hollywood",
+    "notice": "Zero Matter deutet die Dunkle Dimension an. In sich abgeschlossen – keine Weltuntergangsgefahr.",
+    "mcuImportance": "Die Peggy-Carter-Serie ist die beste historische Produktion des MCU. Angesiedelt im New York der Nachkriegszeit, erkundet sie, was die fähigste weibliche Figur des Franchise tut, als die von den Männern, denen sie diente, geschaffenen Institutionen ihr die berufliche Anerkennung verweigern. Die erste Staffel ist straffer und fokussierter produziert; die Verlegung der Handlung nach Los Angeles in der zweiten Staffel erweitert zwar den Horizont, schwächt aber die spezifische, historisch-feministische Spannung ab, die der ersten Staffel ihren Reiz verlieh. Die Absetzung der Serie vor dem Abschluss ihrer Handlungsstränge bleibt eine der frustrierendsten unvollendeten Produktionen des Franchise.",
+    "mcuPlacement": "Agent Carter (Staffel 2) spielt im Jahr 1947 und steht an Position 4 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Staffel ist empfehlenswert – man kann sie zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken in die folgenden Episoden hinein."
   },
 
   {
@@ -72,11 +72,11 @@ window.MOVIES = [
     "duration": "2h 4m",
     "source": "https://marvelwatchlist.com/movies/captain-marvel/",
     "poster": "assets/posters/image4.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Die Geschichte folgt Carol Danvers, die zu einer der mächtigsten Heldinnen des Universums wird, als die Erde in einen galaktischen Krieg zwischen zwei außerirdischen Rassen gerät. Captain Marvel spielt in den 1990er-Jahren und ist ein brandneues Abenteuer aus einer bisher unbekannten Ära des Marvel Cinematic Universe.",
+    "watchNote": "STOPP vor dem Abspann – die Szene nach dem Abspann gehört nach Infinity War.",
+    "notice": "Carol Danvers wird zur mächtigsten Heldin im MCU. Ihre Vorgeschichte aus den 1990er-Jahren erklärt, warum sie so lange nicht mehr auf der Erde war.",
+    "mcuImportance": "Der Film über Carol Danvers' Ursprungsgeschichte erschien als erster Solofilm der Reihe mit einer weiblichen Hauptrolle und als das Projekt, das sich am deutlichsten des 90er-Jahre-Stils bewusst war. Die nicht-lineare Erzählstruktur – Carol setzt ihre Vergangenheit gemeinsam mit dem Publikum zusammen – unterstreicht die Entwicklung der Figur: Sie entdeckt nicht ihre Kräfte wieder, sondern ihre Identität. Der Film bringt Carol außerdem mit einem jungen Nick Fury zusammen, Jahre vor den Avengers, und die Chemie zwischen den beiden ist das berührendste Element des Films. ",
+    "mcuPlacement": "Captain Marvel spielt im Jahr 1995 und steht an Position 5 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -88,11 +88,11 @@ window.MOVIES = [
     "duration": "2h 12m",
     "source": "https://marvelwatchlist.com/movies/x-men-first-class/",
     "poster": "assets/posters/image5.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Bevor Charles Xavier und Erik Lensherr die Namen Professor X und Magneto annahmen, waren sie zwei junge Männer, die gerade erst ihre Kräfte entdeckten. Bevor sie zu Erzfeinden wurden, waren sie engste Freunde und arbeiteten mit anderen Mutanten (einigen bekannten, einigen neuen) zusammen, um die größte Bedrohung abzuwenden, die die Welt je erlebt hat.",
+    "watchNote": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Die Vorgeschichte von Xavier und Magneto – ihre Freundschaft, ihre Trennung und ihre unterschiedlichen Ideologien. Beide sind für Doomsday mit den Originaldarstellern bestätigt.",
+    "mcuImportance": "Matthew Vaughns Prequel-Reboot ist der politisch tiefgründigste X-Men-Film. Er nutzt die Kubakrise sowohl als historischen Hintergrund als auch als strukturelle Metapher – zwei Gruppen von Menschen, die die Macht haben, einander zu vernichten, stehen vor der Wahl zwischen Koexistenz und Auslöschung. Michael Fassbenders junger Magneto ist der emotionale Motor des Films: ein Holocaust-Überlebender, dessen Wut vollkommen berechtigt ist und dessen Hinwendung zum Extremismus die einfühlsamste Radikalisierung der gesamten Reihe darstellt. Der Film funktioniert in seinen ersten beiden Akten als Spionagethriller, bevor er im dritten Akt zur Ursprungsgeschichte wird. Diese Kombination verleiht ihm eine tonale Bandbreite, die die Hauptreihe der X-Men-Filme selten erreichte.",
+    "mcuPlacement": "X-Men: Erste Entscheidung spielt im Jahr 1962 und steht an sechster Stelle von 140 in der chronologischen Reihenfolge der MCU-Filme. Die Bewertung lautet „Empfohlen“ – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -104,11 +104,11 @@ window.MOVIES = [
     "duration": "1h 47m",
     "source": "https://marvelwatchlist.com/movies/x-men-origins-wolverine/",
     "poster": "assets/posters/image6.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nachdem er versucht hat, nach 200 Jahren ein normales Leben zu führen, macht sich Logan auf, einen Tod zu rächen, indem er das Mutantenprogramm Weapon X durchläuft und zu Wolverine wird.",
+    "watchNote": "Optional – Logan ist der unverzichtbare Wolverine-Film.",
+    "notice": "Wolverines Weapon-X-Ursprung – wie Logan zu seinem Adamantium-Skelett kam. Optionale Nebenhandlung der Fox-Saga.",
+    "mcuImportance": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuPlacement": "X-Men Origins: Wolverine spielt in den Jahren 1845–1979 und steht an Position 7 von 140 in der chronologischen Reihenfolge der MCU-Filme. Der Film ist optional – er kann übersprungen werden, ohne dass die Haupthandlung beeinträchtigt wird. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken als Vorboten für die folgenden Ereignisse. "
   },
 
   {
@@ -120,11 +120,11 @@ window.MOVIES = [
     "duration": "1h 44m",
     "source": "https://marvelwatchlist.com/movies/x-men/",
     "poster": "assets/posters/image7.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Zwei Mutanten, Rogue und Wolverine, kommen an eine private Akademie für ihresgleichen, deren dort ansässiges  Superheldenteam , die X-Men, sich einer Terrororganisation mit ähnlichen Kräften entgegenstellen muss.",
+    "watchNote": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Der erste X-Men-Film: Xaviers Schule, Magnetos Bruderschaft und ihr erstes Aufeinandertreffen. Einige der Darsteller sind auch in Doomsday dabei.",
+    "mcuImportance": "Bryan Singers X-Men-Film aus dem Jahr 2000 machte das  Superhelden-Kino für ein modernes Publikum wieder attraktiv, nachdem Batman & Robin das Genre beinahe begraben hatte. Patrick Stewart und Ian McKellen verleihen dem Film echte dramatische Tiefe – die Mutanten-Allegorie wird so ernst genommen, dass der Konflikt zwischen Anpassung und Widerstand nach wie vor substanziell wirkt. Hugh Jackmans Wolverine war eine Last-Minute-Besetzung, die die Produktion überraschte, und das Franchise, das um ihn herum entstand, beweist, wie glücklich sich diese Umbesetzung erwies.",
+    "mcuPlacement": "X-Men spielt im Jahr 2000 und steht an Position 8 von 140 in der chronologischen Reihenfolge der MCU-Filme. Die Bewertung lautet „Empfohlen“ – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken in die folgenden Ereignisse hinein. "
   },
 
   {
@@ -136,11 +136,11 @@ window.MOVIES = [
     "duration": "2h 14m",
     "source": "https://marvelwatchlist.com/movies/x2-x-men-united/",
     "poster": "assets/posters/image8.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Professor Charles Xavier und sein Team aus genetisch begabten Superhelden sehen sich einer wachsenden Welle mutantenfeindlicher Stimmung gegenüber, angeführt von Colonel William Stryker. Storm, Wolverine und Jean Grey müssen sich mit Magneto und Mystique verbünden, um Strykers Plan zur Ausrottung aller Mutanten zu vereiteln. ",
+    "watchNote": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Der beste Teil der Originaltrilogie. Colonel Strykers Krieg gegen Mutanten zwingt die X-Men und Magnetos Bruderschaft zu einem brüchigen Bündnis.",
+    "mcuImportance": "Die Fortsetzung X2 ist der stärkste Film der Singer-X-Men-Reihe. Er baut auf den etablierten Charakterbeziehungen auf und präsentiert mit William Stryker einen Bösewicht, dessen Bedrohung nicht nur physisch, sondern auch staatlich und systembedingt ist. Die Nightcrawler-Szene im Weißen Haus bleibt die beste Actionsequenz der gesamten Fox-X-Men-Reihe: zwei Minuten präziser Choreografie, die die Teleportationskraft der Figur nutzt, um eine für diesen Film einzigartige Bildsprache zu schaffen. Strykers Plan ist die konzeptionell ambitionierteste Bedrohung der Reihe, und der Film nimmt sie mit der gebotenen Ernsthaftigkeit auf. ",
+    "mcuPlacement": "X2: X-Men United spielt im Jahr 2003 und steht an Position 9 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -152,11 +152,11 @@ window.MOVIES = [
     "duration": "1h 44m",
     "source": "https://marvelwatchlist.com/movies/x-men-the-last-stand/",
     "poster": "assets/posters/image9.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Als ein Heilmittel gegen Mutationen gefunden wird, ziehen sich die Fronten zwischen den von Professor Charles Xavier angeführten X-Men und Magnetos Bruderschaft der Mutanten deutlich ab.",
+    "watchNote": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Ein Heilmittel gegen Mutationen spaltet die Mutanten und mit ihnen die X-Men und Magnetos Bruderschaft. Der letzte Film der Originaltrilogie. Einige der Darsteller sind für „Doomsday“ bestätigt.",
+    "mcuImportance": "Brett Ratners abschließendes Kapitel opferte die langfristige Charakterentwicklung dem Spektakel, was das Publikum damals frustrierte und im Nachhinein noch schlechter wirkt. Die Phoenix-Storyline – der ambitionierteste Erzählstrang der Reihe – wurde zu einer Nebenhandlung degradiert, anstatt ihr die nötige Spielfilmlänge zu verleihen, und Jean Greys Entwicklung leidet entsprechend. Die Geschichte um das Heilmittel für Mutanten ist eine substanziellere Metapher als die Haupthandlung, erhält aber deutlich weniger Leinwandzeit. Ihr nachhaltigstes Vermächtnis mag sein, dass „X-Men: Zukunft ist Vergangenheit“ überhaupt existieren musste.",
+    "mcuPlacement": "X-Men: Der letzte Widerstand spielt im Jahr 2006 und steht an Position 10 von 140 in der chronologischen Reihenfolge des MCU. Er ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken in die folgenden Ereignisse hinein."
   },
 
   {
@@ -168,11 +168,11 @@ window.MOVIES = [
     "duration": "2h 6m",
     "source": "https://marvelwatchlist.com/movies/the-wolverine/",
     "poster": "assets/posters/image10.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Wolverine stellt sich seinem ultimativen Widersacher – und wird auf die Probe gestellt, seine physischen, emotionalen und sterblichen Grenzen zu überschreiten – auf einer lebensverändernden Reise ins moderne Japan.",
+    "watchNote": "Optional — verbindet The Last Stand mit Days of Future Past.",
+    "notice": "Logan, von seiner Vergangenheit geplagt, wird von einem Mann, dessen Leben er vor Jahrzehnten rettete, nach Japan gerufen. Die Szene nach dem Abspann bereitet die Handlung von „X-Men: Zukunft ist Vergangenheit“ vor.",
+    "mcuImportance": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuPlacement": "„The Wolverine“ spielt im Jahr 2013 und steht an Position 11 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist optional – man kann ihn überspringen, ohne die Haupthandlung zu verpassen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -184,11 +184,11 @@ window.MOVIES = [
     "duration": "2h 11m",
     "source": "https://marvelwatchlist.com/movies/x-men-days-of-future-past/",
     "poster": "assets/posters/image11.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Das ultimative X-Men-Ensemble kämpft in zwei Zeitepochen um das Überleben der Spezies, indem es sich mit seinen jüngeren Ichs in einer epischen Schlacht verbündet, die die Vergangenheit verändern muss – um unsere Zukunft zu retten.",
+    "watchNote": "In einer düsteren Zukunft wird Wolverines Bewusstsein ins Jahr 1973 zurückgeschickt, um das auslösende Ereignis zu verhindern. Dadurch treffen die ursprünglichen und jüngeren X-Men aufeinander. Dies ist wichtig, um zu verstehen, welche X-Men in „Doomsday“ mitmischen.",
+    "notice": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuImportance": "„X-Men: Zukunft ist Vergangenheit“ ist der bisher strukturell anspruchsvollste X-Men-Film. Die Zeitreise dient hier nicht dazu, die Reihe neu zu starten, sondern um zwanzig Jahre Kontinuität mit zwei verschiedenen Besetzungen zu verknüpfen. Die Quicksilver-Sequenz in der Pentagon-Küche zählt bis heute zu den einfallsreichsten Verwendungen von Zeitlupe im Actionkino – vielfach imitiert, aber nie erreicht. Michael Fassbender und James McAvoy konnten in diesem Film ihr bestes Material der Reihe präsentieren, und die langjährige Verbundenheit des Publikums mit beiden Darstellern wird mit großem Respekt behandelt.",
+    "mcuPlacement": "X-Men: Zukunft ist Vergangenheit spielt im Jahr 1973 und steht an Position 12 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -200,11 +200,11 @@ window.MOVIES = [
     "duration": "2h 24m",
     "source": "https://marvelwatchlist.com/movies/x-men-apocalypse/",
     "poster": "assets/posters/image12.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nach dem Wiederauftauchen des ersten Mutanten der Welt, des Weltenzerstörers Apocalypse, müssen sich die X-Men vereinen, um seinen Plan, der die Auslöschung der Menschheit zur Folge haben könnte, zu vereiteln. ",
+    "watchNote": "Optional — setzt die Handlung von First Class und Days of Future Past fort.",
+    "notice": "Die jungen X-Men treffen 1983 auf En Sabah Nur – den ersten Mutanten. Teil der neu gestarteten Zeitlinie nach Days of Future Past.",
+    "mcuImportance": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuPlacement": "X-Men: Apocalypse spielt im Jahr 1983 und steht an Position 13 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken in die folgenden Ereignisse hinein."
   },
 
   {
@@ -216,11 +216,11 @@ window.MOVIES = [
     "duration": "1h 54m",
     "source": "https://marvelwatchlist.com/movies/dark-phoenix/",
     "poster": "assets/posters/image13.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Die X-Men stehen vor ihrem gefährlichsten und mächtigsten Feind, als Jean Grey die Kontrolle über sich verliert. Während einer Rettungsmission im Weltraum wird sie beinahe getötet, als sie von einer mysteriösen kosmischen Kraft getroffen wird. Zurück auf der Erde macht diese Kraft sie nicht nur unendlich viel stärker, sondern auch deutlich instabiler. Die X-Men müssen nun zusammenhalten, um ihre Seele zu retten und gegen Aliens zu kämpfen, die Greys neue Fähigkeiten nutzen wollen, um die Galaxie zu beherrschen. ",
+    "watchNote": "Optional – der letzte Film der Fox X-Men-Saga.",
+    "notice": "Jean Greys Phoenix-Handlungsbogen im Jahr 1992 – der letzte Fox X-Men-Film vor Deadpool & Wolverine.",
+    "mcuImportance": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuPlacement": "Dark Phoenix spielt im Jahr 1992 und steht an Position 14 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -232,11 +232,11 @@ window.MOVIES = [
     "duration": "2h 6m",
     "source": "https://marvelwatchlist.com/movies/iron-man/",
     "poster": "assets/posters/image14.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nachdem er in einer afghanischen Höhle gefangen gehalten wurde, entwickelt der Milliardär und Ingenieur Tony Stark einen einzigartigen, bewaffneten Rüstungsanzug, um das Böse zu bekämpfen.",
+    "watchNote": "Schau dir den gesamten Abspann an.",
+    "notice": "Der milliardenschwere Waffenfabrikant Tony Stark baut einen Kampfanzug, um der Gefangenschaft zu entkommen und wird zu Iron Man. Der Film, der das MCU begründete.",
+    "mcuImportance": "Der Film, der das MCU begründete, basierte auf der Annahme, dass eine eher zweitrangige Marvel-Figur ein ganzes Franchise tragen könnte, wenn die Besetzung stimmte. Robert Downey Jr.s Tony Stark prägte die Blaupause für das Charisma eines MCU-Protagonisten: schlagfertig, technisch brillant, im Grunde egoistisch und fähig zu echter Veränderung. Seitdem wurde jede neue Heldeneinführung daran gemessen. Die Höhlenszene, in der ein Mann eine Waffe baut, um der Gefangenschaft zu entkommen, und sich stattdessen entscheidet, etwas Besseres zu werden, zählt bis heute zu den packendsten Ursprungsgeschichten des modernen Kinos. Downeys Darstellung gab den Ton für ein ganzes Filmuniversum an.",
+    "mcuPlacement": "Iron Man spielt im Jahr 2008 und steht an Position 29 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -248,11 +248,11 @@ window.MOVIES = [
     "duration": "2h 4m",
     "source": "https://marvelwatchlist.com/movies/iron-man-2/",
     "poster": "assets/posters/image15.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nachdem die Welt nun von seinem Doppelleben als gepanzerter Superheld Iron Man weiß, steht der Milliardär und Erfinder Tony Stark unter Druck von Regierung, Presse und Öffentlichkeit, seine Technologie mit dem Militär zu teilen. Stark, der seine Erfindung nicht aufgeben will, muss – mit Pepper Potts und James „Rhodey“ Rhodes an seiner Seite – neue Allianzen schmieden und sich mächtigen Feinden stellen.",
+    "watchNote": "STOPP vor dem Abspann – die Abspannszene gehört DIREKT VOR Thor.",
+    "notice": "Führt War Machine (James Rhodes), Black Widow und die weitere SHIELD-Welt ein.",
+    "mcuImportance": "Die erste Marvel-Fortsetzung hatte die schwierige Aufgabe, das Universum zu erweitern, ohne eine in sich abgeschlossene Geschichte zu erzählen. Sie führt Black Widow ein, etabliert Rhodey im War-Machine-Anzug und legt mit der Nick-Fury-Nebenhandlung den Grundstein für die Avengers – doch die Aufteilung in Justin Hammer und Whiplash als Antagonisten schwächt beide Bedrohungen eher ab, als sie zu verstärken. Der nachhaltigste Beitrag des Films ist die Stark Expo als Schauplatz und das Konzept von Starks Technologie als geopolitische Belastung ebenso wie als persönliches Geschenk. Es ist das deutlichste frühe Beispiel dafür, wie das MCU die Qualität eigenständiger Erzählungen der Franchise-Architektur unterordnet.",
+    "mcuPlacement": "Iron Man 2 spielt im Jahr 2010 und steht an Position 30 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -264,11 +264,11 @@ window.MOVIES = [
     "duration": "1h 52m",
     "source": "https://marvelwatchlist.com/movies/the-incredible-hulk/",
     "poster": "assets/posters/image16.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Der Wissenschaftler Bruce Banner sucht auf der ganzen Welt nach einem Gegenmittel gegen die unbändige Wut in ihm: den Hulk. Doch als ihn die Militärstrategen, die seine Kräfte ausnutzen wollen, zurück in die Zivilisation zwingen, steht er plötzlich einem neuen, tödlichen Feind gegenüber.",
+    "watchNote": "Alle Credits ansehen",
+    "notice": "Bruce Banners Ursprungsgeschichte im MCU. Sie etabliert die Abomination und die Spannung zwischen Bruce und dem Hulk, die sich durch das gesamte Finale von Endgame zieht.",
+    "mcuImportance": "Als einziger MCU-Film, in dem ein Schauspieler auf Franchise-Ebene neu besetzt wurde – Edward Norton wurde vor „The Avengers“ durch Mark Ruffalo ersetzt –, ist „Der unglaubliche Hulk“ auch das direkteste Genre-Experiment der ersten Phase: ein Monsterfilm,  der eher an Ang Lees „Hulk“ von 2003 als an eine klassische Ursprungsgeschichte erinnert. Die Produktion verlief kontrovers, Norton überarbeitete das Drehbuch maßgeblich, und der finale Schnitt spiegelt einen offiziell anerkannten kreativen Streit wider. Der Film führte die Abomination ein und etablierte Harlem als Schauplatz, der Jahre später für Luke Cage von Bedeutung sein sollte. Er bleibt der am meisten isolierte Teil des MCU – zwar als kanonisch anerkannt, aber losgelöst von der visuellen und tonalen Kontinuität des Franchises. ",
+    "mcuPlacement": "„Der unglaubliche Hulk“ spielt im Jahr 2010 und steht an Position 31 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -280,8 +280,8 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/iron-man-2-post-credit-scene/",
     "poster": "assets/posters/image17.webp",
-    "description": "",
-    "watchNote": "",
+    "description": "Die Szene nach dem Abspann von Iron Man 2. Sie leitet zu Thor über.",
+    "watchNote": "Dies sind 2 Minuten aus Iron Man 2 , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht dieser Ausschnitt, und nichts weiter.",
     "notice": "",
     "mcuImportance": "",
     "mcuPlacement": ""
@@ -296,11 +296,11 @@ window.MOVIES = [
     "duration": "1h 55m",
     "source": "https://marvelwatchlist.com/movies/thor/",
     "poster": "assets/posters/image18.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Entgegen dem Willen seines Vaters Odin entfacht der mächtige Thor – ein kraftvoller, aber arroganter Kriegsgott – leichtsinnig einen uralten Krieg neu. Zur Strafe wird Thor auf die Erde verbannt und muss dort unter den Menschen leben. Dort erfährt er, was es heißt, ein wahrer Held zu sein, als der gefährlichste Schurke seiner Welt die finstersten Mächte Asgards zur Invasion der Erde entsendet.",
+    "watchNote": "STOPP vor dem Abspann – die Abspannszene gehört DIREKT VOR The Avengers",
+    "notice": "Thors Ursprung: Der arrogante Thronfolger Asgards wird auf die Erde verbannt, um zu lernen, was einen Helden ausmacht, während sein Bruder Loki seine ersten Schritte unternimmt. Thor ist für den Kampf am Tag des Jüngsten Gerichts bestätigt. ",
+    "mcuImportance": "Der erste Thor-Film stand vor einer konzeptionell schwierigen Aufgabe: einen nordischen Gott nahbar zu machen, indem man ihn all seiner göttlichen Aura beraubte. Die an Shakespeare erinnernde Dynamik zwischen Odin, Thor und Loki ist die bewusst theatralischste der gesamten Reihe – und in Kenneth Branaghs Inszenierung wirkt sie wie eine komprimierte klassische Tragödie. Tom Hiddlestons Einführung von Loki ist die folgenreichste Einzelleistung der frühen Thor-Filme: Die Komplexität der Figur überflügelte sofort die Handlung, die sie eigentlich bändigen sollte. Im Film geht es weniger darum, dass Thor Demut lernt, als vielmehr darum, dass das Publikum lernt, Loki ernst zu nehmen.",
+    "mcuPlacement": "Thor spielt im Jahr 2010 und steht an Position 34 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -312,8 +312,8 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/captain-america-the-first-avenger-credits/",
     "poster": "assets/posters/image19.webp",
-    "description": "",
-    "watchNote": "",
+    "description": "Die Abspannszene von „The First Avenger“: ein erster Blick auf „The Avengers“. Steve Rogers wird Doomsday spielen.",
+    "watchNote": "Dies sind 2 Minuten aus Captain America: The First Avenger , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Szene auch, und nichts weiter.",
     "notice": "",
     "mcuImportance": "",
     "mcuPlacement": ""
@@ -328,8 +328,8 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/thor-post-credit-scene/",
     "poster": "assets/posters/image20.webp",
-    "description": "",
-    "watchNote": "",
+    "description": "Die Szene nach dem Abspann von Thor. Sie leitet zu The Avengers über.",
+    "watchNote": "Dies sind 2 Minuten Thor , daher hat es keine eigene Watchlist: Was der Film braucht, braucht dieses Video, und nichts weiter.",
     "notice": "",
     "mcuImportance": "",
     "mcuPlacement": ""
@@ -344,11 +344,11 @@ window.MOVIES = [
     "duration": "2h 23m",
     "source": "https://marvelwatchlist.com/movies/the-avengers/",
     "poster": "assets/posters/image21.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Als ein unerwarteter Feind auftaucht und die globale Sicherheit bedroht, braucht Nick Fury, Direktor der internationalen Friedensorganisation SHIELD, dringend ein Team, um die Welt vor dem drohenden Untergang zu bewahren. Eine waghalsige Rekrutierungsaktion beginnt – rund um den Globus!",
+    "watchNote": "Alle Credits ansehen",
+    "notice": "Das Originalteam versammelt sich, um Loki und den Tesserakt aufzuhalten. Dies ist das Vorbild für alle späteren Team-Up-Filme. Unbedingt die Szene nach dem Abspann ansehen!",
+    "mcuImportance": "Vor „The Avengers“ war ein  Superhelden-Ensemblefilm dieser Größenordnung noch nie erfolgreich umgesetzt worden. Joss Whedons Kunst bestand darin, jeden Charakter als Hauptfigur mit konkurrierenden Egos zu behandeln, anstatt nur Nebenfiguren zu haben, die einen Helden unterstützen. Die Streitszene auf dem Helicarrier ist bis heute ein Meisterwerk darin, Dialoge so einzusetzen, dass sie die Wirkung erzielen, die sonst von der Action kommt – sechs Superhelden, ein Raum und echte dramatische Spannung. Der Film präsentierte dem Publikum außerdem Loki als einen ernstzunehmenden Kinobösewicht, und das Genre hat seitdem unzählige Nachahmer hervorgebracht.",
+    "mcuPlacement": "„The Avengers“ spielt im Jahr 2012 und steht an Position 35 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -360,11 +360,11 @@ window.MOVIES = [
     "duration": "2h 10m",
     "source": "https://marvelwatchlist.com/movies/iron-man-3/",
     "poster": "assets/posters/image22.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Als Tony Starks Welt von einem furchterregenden Terroristen namens Mandarin zerstört wird, beginnt für ihn eine Odyssee des Wiederaufbaus und der Vergeltung.",
+    "watchNote": "Abspann ansehen",
+    "notice": "Tony Stark, erschüttert nach der Schlacht um New York, stellt sich einem Terroristen namens Mandarin. Der persönlichste Iron-Man-Film.",
+    "mcuImportance": "Shane Blacks Beitrag zur Iron-Man-Reihe ist der tonal markanteste – er basiert auf der Freundschaft zwischen Stark und einem zehnjährigen Jungen in Tennessee und ist als Dekonstruktion der Beziehung des Superhelden zu seiner Rüstung angelegt. Ben Kingsleys Mandarin, ein Terrorist, der seine Angriffe weltweit überträgt, verleiht dem Film einen Bösewicht, der auf geopolitischer Panikmache beruht. Es ist der einzige Iron-Man-Film, der Tony Starks Angstzustände und seine posttraumatische Belastungsstörung thematisiert und damit die Folgen nach den Avengers vorwegnimmt, die Age of Ultron weniger überzeugend darstellen sollte.",
+    "mcuPlacement": "Iron Man 3 spielt in den Jahren 2013–2014 und steht an Position 37 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung der folgenden Filme weiterführen."
   },
 
   {
@@ -376,11 +376,11 @@ window.MOVIES = [
     "duration": "1h 52m",
     "source": "https://marvelwatchlist.com/movies/thor-the-dark-world/",
     "poster": "assets/posters/image23.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Thor kämpft, um die Ordnung im Kosmos wiederherzustellen … doch ein uraltes Volk unter der Führung des rachsüchtigen Malekith kehrt zurück, um das Universum erneut in Dunkelheit zu stürzen. Angesichts eines Feindes, dem selbst Odin und Asgard nicht gewachsen sind, muss Thor seine bisher gefährlichste und persönlichste Reise antreten – eine Reise, die ihn mit Jane Foster wiedervereint und ihn zwingt, alles zu opfern, um uns alle zu retten.",
+    "watchNote": "Alle Credits ansehen",
+    "notice": "Thor muss sich Malekiths Dunkelelfen und einer uralten Macht namens Äther stellen und ist gezwungen, seinen gefangenen Bruder Loki um Hilfe zu bitten. Dies bereitet den Boden für Thor: Ragnarok.",
+    "mcuImportance": "Der zweite Thor-Film gilt gemeinhin als schwächster Teil des MCU, und diese Kritik ist berechtigt: Die Dunkelelfen sind die blassesten Antagonisten der Reihe, und die Äther-Handlung ist ein reiner MacGuffin mit minimaler dramatischer Bedeutung. Doch er bietet Loki in den Gefängnisszenen sein bisher gehaltvollstes Material, und die Chemie zwischen Hiddleston und Hemsworth trägt den Film weit über das hinaus, was die Handlung eigentlich verdient. Sein nachhaltigster Beitrag ist die Etablierung der Neun Reiche als funktionierendes kosmologisches System – eine Grundlage, auf der spätere Filme aufbauen sollten. ",
+    "mcuPlacement": "Thor: The Dark World spielt im Jahr 2013 und steht an Position 38 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -392,11 +392,11 @@ window.MOVIES = [
     "duration": "2h 16 m",
     "source": "https://marvelwatchlist.com/movies/captain-america-the-winter-soldier/",
     "poster": "assets/posters/image24.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nach den verheerenden Ereignissen in New York, bei denen die Avengers ums Leben kamen, lebt Steve Rogers, alias Captain America, zurückgezogen in Washington, D.C. und versucht, sich an die moderne Welt anzupassen. Doch als ein SHIELD-Kollege angegriffen wird, gerät Steve in ein Netz aus Intrigen, das die Welt in Gefahr bringt. Gemeinsam mit der Black Widow versucht Captain America, die immer größer werdende Verschwörung aufzudecken und gleichzeitig professionelle Attentäter abzuwehren, die ihn auf Schritt und Tritt verfolgen. Als das ganze Ausmaß des finsteren Plans enthüllt wird, bitten Captain America und die Black Widow einen neuen Verbündeten um Hilfe: den Falcon. Doch schon bald sehen sie sich einem unerwarteten und gefährlichen Feind gegenüber – dem Winter Soldier.",
+    "watchNote": "Abspann ansehen",
+    "notice": "Steve Rogers, der nun für SHIELD arbeitet, gerät nach einem Angriff auf einen Kollegen in eine Verschwörung und wird von einem Attentäter namens Winter Soldier gejagt. Ein Politthriller, der das MCU für immer verändern wird. Sam Wilson, der hier sein Debüt gibt, wird für Doomsday bestätigt.",
+    "mcuImportance": "„The Winter Soldier“ war der Film, mit dem das MCU sein Potenzial als Politthriller entdeckte. Er übertrug die paranoide Atmosphäre von Verschwörungsfilmen der 1970er-Jahre – „Die drei Tage des Condor“, „Die Unbestechlichen“ – auf eine Superhelden-Geschichte, und das Ergebnis ist eine Spannung, die in diesem Genre selten zu finden ist. Die Verschwörung stellt Steve Rogers als die einzige Figur im Franchise auf die Probe, deren Werte nicht verhandelbar sind, und die aufgedeckten Wahrheiten prägen das MCU für Jahre. Der Film führte außerdem die Russo-Brüder ein, die später vier der erfolgreichsten Marvel-Filme aller Zeiten inszenieren sollten.",
+    "mcuPlacement": "Captain America: The Winter Soldier spielt im Jahr 2014 und steht an Position 41 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. Agents of SHIELD (Staffel 1) wird nach diesem Film ab Folge 17 fortgesetzt."
   },
 
   {
@@ -408,11 +408,11 @@ window.MOVIES = [
     "duration": "2h 1m",
     "source": "https://marvelwatchlist.com/movies/guardians-of-the-galaxy/",
     "poster": "assets/posters/image25.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Lichtjahre von der Erde entfernt, 26 Jahre nach seiner Entführung, gerät Peter Quill ins Visier einer Menschenjagd, nachdem er eine Kugel entdeckt hat, die von Ronan dem Ankläger begehrt wird.",
+    "watchNote": "Sehen Sie sich beide Abspannszenen an",
+    "notice": "Peter Quill, Gamora, Rocket, Groot und Drax: Fünf Gesetzlose, die wegen einer Kugel, die Ronan der Ankläger begehrt, zusammengeführt werden. Dies eröffnet die kosmische Seite des MCU.",
+    "mcuImportance": "Die ersten Guardians of the Galaxy bewiesen, dass Marvels Erfolgsrezept auch jenseits etablierter Comic-Ikonen funktioniert: Niemand hätte 2014 erwartet, dass ein sprechender Waschbär und ein intelligenter Baum zu den beliebtesten Figuren des Franchise werden würden. Der Einsatz von Popmusik der 70er als emotionaler Kontrast war wirklich neu – „Hooked on a Feeling“ während eines außerirdischen Gefängnisausbruchs gehört bis heute zu den einprägsamsten Eröffnungsszenen des MCU. Dieser Film bewies, dass das Universum Platz für Humor, Herz und Genre-Mix bot, den die Avengers-Filme nicht bieten konnten.",
+    "mcuPlacement": "Guardians of the Galaxy spielt im Jahr 2014 und steht an Position 42 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -424,11 +424,11 @@ window.MOVIES = [
     "duration": "2h 16m",
     "source": "https://marvelwatchlist.com/movies/guardians-of-the-galaxy-vol-2/",
     "poster": "assets/posters/image26.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Die Guardians müssen darum kämpfen, ihre neu gefundene Familie zusammenzuhalten, während sie die Geheimnisse um Peter Quills wahre Abstammung aufdecken.",
+    "watchNote": "Sehen Sie sich alle 5 Abspannsequenzen an",
+    "notice": "Die Guardians versuchen, als Familie zusammenzuhalten, während Peter Quill endlich erfährt, wer sein Vater ist. Emotional der stärkste Guardians-Film, doch ein eindeutiges Happy End im Kampf gegen Doomsday bleibt aus.",
+    "mcuImportance": "Während der erste Guardians-Film das Team aufbaute, zerreißt der zweite es entlang persönlicher Konfliktlinien und formt es neu, basierend auf verdienter statt situationsbedingter Loyalität. Peter Quill trifft endlich seinen Vater Ego, gespielt von Kurt Russell, und der Film ist am stärksten in der Auseinandersetzung mit der Bedeutung dieser Wiedervereinigung für ihn. Yondus Entwicklung vertieft rückwirkend alles, was den ersten Teil ausmachte, und liefert Michael Rooker das beste Material seiner MCU-Karriere.",
+    "mcuPlacement": "Guardians of the Galaxy Vol. 2 spielt im Jahr 2014 und steht an Position 43 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -440,11 +440,11 @@ window.MOVIES = [
     "duration": "2h 21m",
     "source": "https://marvelwatchlist.com/movies/avengers-age-of-ultron/",
     "poster": "assets/posters/image27.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Als Tony Stark versucht, ein stillgelegtes Friedensprogramm wiederzubeleben, gerät alles außer Kontrolle und die mächtigsten Helden der Erde werden auf die ultimative Probe gestellt, während das Schicksal des Planeten auf dem Spiel steht. Der Schurke Ultron taucht auf, und es liegt an den Avengers, ihn an der Umsetzung seiner finsteren Pläne zu hindern. Schon bald ebnen brüchige Allianzen und unerwartete Ereignisse den Weg für ein episches und einzigartiges globales Abenteuer.",
+    "watchNote": "Schau dir die Szene nach dem Abspann an.",
+    "notice": "Tony Stark entwickelt Ultron, ein Friedensprogramm, das sich gegen die Avengers wendet. Wanda und Pietro Maximoff sowie Vision werden eingeführt, und die Spannungen, die zum Bürgerkrieg führen, werden gelegt.",
+    "mcuImportance": "Ultron hatte die undankbare Aufgabe, auf den ersten Avengers-Film zu folgen, und das merkt man: Die Produktion war holprig, der Bösewicht im Vergleich zum Konzept unterentwickelt, und die Visionen in der Mitte des Films wurden offensichtlich in der Postproduktion neu zusammengesetzt. Was erhalten blieb, ist die Einführung von Scarlet Witch und Vision, Hawkeyes ruhige, familiäre Nebenhandlung, die das meist übersehene Mitglied der Gruppe menschlicher macht, und die Sokovia-Sequenz als actionreiches Spektakel mit Konsequenzen, auf das die Reihe immer wieder zurückkam. Es bleibt das Paradebeispiel dafür, was passiert, wenn eine Fortsetzung die Vorbereitung zukünftiger Filme über ihre eigene innere Geschichte stellt.",
+    "mcuPlacement": "Avengers: Age of Ultron spielt im Jahr 2015 und steht an Position 47 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. Agents of SHIELD (Staffel 2) wird nach diesem Film ab Folge 20 fortgesetzt."
   },
 
   {
@@ -456,11 +456,11 @@ window.MOVIES = [
     "duration": "1h 57m",
     "source": "https://marvelwatchlist.com/movies/ant-man/",
     "poster": "assets/posters/image28.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Mit der erstaunlichen Fähigkeit, seine Größe zu verringern und gleichzeitig seine Stärke zu erhöhen, muss Meisterdieb Scott Lang seinen inneren Helden entdecken und seinem Mentor, Dr. Hank Pym, helfen, das Geheimnis seines spektakulären Ant-Man-Anzugs vor einer neuen Generation übermächtiger Bedrohungen zu schützen. Angesichts scheinbar unüberwindbarer Hindernisse müssen Pym und Lang einen Coup planen und durchführen, der die Welt retten wird.",
+    "watchNote": "Abspann ansehen",
+    "notice": "Scott Lang wird zu Ant-Man und wird von Hank Pym für einen Raubüberfall rekrutiert. Dabei wird das Quantenreich eingeführt, das später im MCU noch einmal eine Rolle spielt. Scott wird für Doomsday bestätigt.",
+    "mcuImportance": "Edgar Wrights Entwicklungsgeschichte prägt den fertigen Film – genug von seiner Arbeit ist erhalten geblieben, um die Konturen einer exzentrischeren Komödie erahnen zu lassen, die der späteren Produktion zugrunde lag. Paul Rudds Scott Lang bildet einen bewussten Kontrast zum typischen Milliardär-Genie der Reihe: ein Dieb und alleinerziehender Vater, dessen Fähigkeiten erlernt und widerwillig erworben wurden, anstatt angeboren zu sein. Die Schrumpfmechanik verleiht den Actionszenen eine formale Originalität, die kein anderer MCU-Film in diesem Umfang je erreicht hat, und der Höhepunkt im Kinderzimmer zählt zu den räumlich kreativsten Sequenzen der Reihe. ",
+    "mcuPlacement": "Ant-Man spielt im Jahr 2015 und steht an Position 49 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -472,11 +472,11 @@ window.MOVIES = [
     "duration": "2h 27m",
     "source": "https://marvelwatchlist.com/movies/captain-america-civil-war/",
     "poster": "assets/posters/image29.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nach den Ereignissen von „Age of Ultron“ verabschieden die Regierungen der Welt ein Gesetz zur Regulierung aller übermenschlichen Aktivitäten. Dies spaltet die Avengers und führt dazu, dass sich zwei Fraktionen auf die Seite von Iron Man bzw. Captain America schlagen, was einen epischen Kampf zwischen ehemaligen Verbündeten auslöst.",
+    "watchNote": "Abspann ansehen",
+    "notice": "Die Avengers spalteten sich aufgrund der Sokovia-Abkommen, wobei Steve Rogers und Tony Stark gegnerische Seiten anführten. Spider-Man und Black Panther gaben ihr Debüt im MCU. Bucky, Sam und Steve wurden für Doomsday bestätigt.",
+    "mcuImportance": "Civil War funktioniert hinsichtlich der Ensemblegröße wie Avengers 2.5, aber gleichzeitig wie ein Captain-America-Film, da Steve Rogers' Überzeugung den moralischen Dreh- und Angelpunkt des Konflikts bildet. Die Flughafenschlacht in Leipzig ist die dynamischste und einfallsreichste Marvel-Actionsequenz vor Endgame – sie führte Black Panther und Spider-Man so ein, dass sich das Publikum Solofilme für beide wünschte. Zemo bleibt der unauffälligste und zugleich effektivste Bösewicht der Reihe: ein Mann ohne Superkräfte und Superwaffe, der stattdessen auf Geduld setzt.",
+    "mcuPlacement": "Captain America: Civil War spielt im Jahr 2016 und steht an Position 53 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. Agents of SHIELD (Staffel 3) wird nach diesem Film ab Folge 20 fortgesetzt."
   },
 
   {
@@ -488,11 +488,11 @@ window.MOVIES = [
     "duration": "0h 4m",
     "source": "https://marvelwatchlist.com/movies/team-thor/",
     "poster": "assets/posters/image30.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Finde heraus, was Thor während der Ereignisse von Captain America: Civil War getrieben hat.",
+    "watchNote": "Komödiantische Mockumentary – überspringbar.",
+    "notice": "Eine Mockumentary enthüllt, dass Thor den Bürgerkrieg verpasst hat und stattdessen mit seinem Mitbewohner Darryl in Australien lebt. Reine Komödie – ohne Auswirkungen auf die Handlung.",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "„Team Thor“ spielt im Jahr 2016 und steht an Position 54 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Der Film ist optional – er kann übersprungen werden, ohne dass die Haupthandlung beeinträchtigt wird. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -504,11 +504,11 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/team-thor-part-2/",
     "poster": "assets/posters/image31.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Eine Fortsetzung der Dokumentarfilmparodie auf das, was Thor und sein Mitbewohner Darryl während der Ereignisse von „Captain America: Civil War“ trieben. Während Cap und Iron Man sich einen Kampf liefern, versucht Thor, Darryl seine Miete in Asgard-Münzen zu bezahlen.",
+    "watchNote": "Kurzkomödie – kann übersprungen werden.",
+    "notice": "Mehr Einblicke in das WG-Leben von Thor und Darryl vor Ragnarök. Humorvoll – ohne Auswirkungen auf die Handlung.",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "Team Thor: Teil 2 spielt im Jahr 2016 und steht an Position 55 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist optional – man kann ihn überspringen, ohne die Haupthandlung zu verpassen. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Szenen nach dem Abspann jedes Films die Handlung des folgenden Films weiterführen. "
   },
 
   {
@@ -520,11 +520,11 @@ window.MOVIES = [
     "duration": "2h 14m",
     "source": "https://marvelwatchlist.com/movies/black-widow/",
     "poster": "assets/posters/image32.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Natasha Romanoff, auch bekannt als Black Widow, wird mit den dunklen Kapiteln ihrer Vergangenheit konfrontiert, als eine gefährliche Verschwörung mit Verbindungen zu ihr aufgedeckt wird. Gejagt von einer Macht, die vor nichts zurückschreckt, um sie zu Fall zu bringen, muss Natasha sich mit ihrer Vergangenheit als Spionin und den zerbrochenen Beziehungen auseinandersetzen, die sie lange vor ihrer Zeit als Avengerin hinterlassen hat.",
+    "watchNote": "STOPP vor dem Abspann – die Szene nach dem Abspann gehört direkt vor Hawkeye.",
+    "notice": "Natasha Romanoff stellt sich im Roten Raum ihrer Vergangenheit und trifft ihre Familie wieder. Außerdem wird Yelena Belova, die Hauptfigur von Thunderbolts*, eingeführt, deren Handlung direkt in Doomsday mündet. ",
+    "mcuImportance": "Der 2021 erschienene, aber kurz nach „Civil War“ spielende Black-Widow-Solofilm stellt eine strukturelle Ausnahme dar: ein Prequel, das spät in der Geschichte der Figur erscheint und dennoch als eigenständiger Spionage-Actionfilm funktioniert. Florence Pughs Yelena Belova erweist sich als die eigentliche Entdeckung, und die Kritik des Films am Roten Raum als System, das Frauen zu Instrumenten degradiert, ist sein emotional schlüssigster Faden. Er ist zudem der selbstreflektierteste Film der Reihe hinsichtlich des jahrzehntelangen Versäumnisses, Romanoff eine eigene Geschichte zu geben.",
+    "mcuPlacement": "Black Widow spielt im Jahr 2016 und steht an Position 59 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -536,11 +536,11 @@ window.MOVIES = [
     "duration": "2h 14m",
     "source": "https://marvelwatchlist.com/movies/black-panther/",
     "poster": "assets/posters/image33.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "König T'Challa kehrt in seine Heimat, das abgeschottete, technologisch hoch entwickelte afrikanische Land Wakanda, zurück, um als neuer Herrscher zu dienen. Doch schon bald muss er sich mit Thronanwärtern innerhalb und außerhalb seines Landes auseinandersetzen. Mit den Kräften, die den Königen von Wakanda vorbehalten sind, nimmt T'Challa die Rolle des Schwarzen Panthers an und verbündet sich mit seiner Ex-Freundin Nakia, der Königinmutter, seiner jüngeren Schwester, Mitgliedern der Dora Milaje (den wakandanischen Spezialkräften) und einem amerikanischen Geheimagenten, um Wakanda vor einem Weltkrieg zu bewahren.",
+    "watchNote": "Abspann ansehen.",
+    "notice": "T'Challa kehrt nach Wakanda zurück, um den Thron zu besteigen, und sieht sich einem Herausforderer gegenüber, der ebenfalls Thronansprüche erhebt. Shuri und Namor sind beide für Doomsday bestätigt.",
+    "mcuImportance": "Black Panther war der erste MCU-Film, der sich explizit auf eine bestimmte kulturelle Tradition als ästhetisches, politisches und emotionales Fundament bezog. Ryan Cooglers Regie verleiht Wakanda ein Innenleben – eine Gesellschaft mit eigener Geschichte, Philosophie und inneren Widersprüchen – anstatt es lediglich als Kulisse für die Handlung zu nutzen. Killmonger ist der moralisch komplexeste Antagonist des Franchise, da seine Kritik an Wakandas Isolationismus im Kern berechtigt ist. Dies zwingt den Film, seine Argumentation ernst zu nehmen, obwohl er seine Methode ablehnt. Der weltweite Einspielerfolg von einer Milliarde Dollar signalisierte einen branchenweiten Wandel hinsichtlich der Geschichten, die die Studios in Auftrag gaben.",
+    "mcuPlacement": "Black Panther spielt im Jahr 2016 und steht an Position 61 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -552,11 +552,11 @@ window.MOVIES = [
     "duration": "2h 13m",
     "source": "https://marvelwatchlist.com/movies/spider-man-homecoming/",
     "poster": "assets/posters/image34.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nach den Ereignissen von Captain America: Civil War versucht Peter Parker mit Hilfe seines Mentors Tony Stark, sein Leben als normaler Highschool-Schüler in Queens, New York City, mit dem Kampf gegen das Verbrechen als sein Superhelden-Alter-Ego Spider-Man in Einklang zu bringen, während eine neue Bedrohung, der Vulture, auftaucht.",
+    "watchNote": "Abspann ansehen.",
+    "notice": "Peters erster Solo-Film im MCU. Tony Stark nimmt ihn unter seine Fittiche, während der Geier Queens bedroht. Die Grundlage für den Peter Parker der späteren Filme.",
+    "mcuImportance": "Der Spider-Man-Reboot des MCU funktioniert, weil er als erste Adaption Peter Parker als Fünfzehnjährigen in den Mittelpunkt stellt – einen Jungen, der sich tatsächlich in Schwierigkeiten befindet und nicht einfach nur seine Jugend spielt. Michael Keatons Vulture ist der bodenständigste Bösewicht der Reihe: ein Bauunternehmer, der durch die Superhelden-Wirtschaft seinen Platz verloren hat und sich dem Waffenschmuggel nicht aus Ideologie, sondern aus wirtschaftlicher Notwendigkeit zuwendet. Peters Schulleben, inklusive seiner Schwärmerei für seine Klassenkameradin Liz, ist mit viel Feingefühl inszeniert und verleiht dem Film seine berührendsten Szenen. Es ist außerdem der einzige Spider-Man-Film, der John Hughes wirklich versteht.",
+    "mcuPlacement": "Spider-Man: Homecoming spielt im Jahr 2016 und steht an Position 62 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -568,11 +568,11 @@ window.MOVIES = [
     "duration": "1h 55m",
     "source": "https://marvelwatchlist.com/movies/doctor-strange/",
     "poster": "assets/posters/image35.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nachdem seine Karriere zerstört wurde, erhält ein brillanter, aber arroganter Chirurg eine neue Chance im Leben, als ihn eine Zauberin unter ihre Fittiche nimmt und ihn ausbildet, die Welt vor dem Bösen zu verteidigen.",
+    "watchNote": "Abspann ansehen.",
+    "notice": "Ein brillanter, arroganter Chirurg verliert die Funktion seiner Hände und wendet sich den mystischen Künsten zu, um sie zu heilen. Dies führt den Zeitstein und die Magie des MCU ein, auf der „No Way Home“ und „Multiverse of Madness“ aufbauen.",
+    "mcuImportance": "Doctor Strange erweiterte das visuelle Vokabular des MCU wie kein anderer Film seit The Avengers und brachte einen von Ditko beeinflussten geometrischen Surrealismus in Sequenzen ein, die auch Jahre später noch beeindrucken. Benedict Cumberbatchs Strange ist eine bewusste Umkehrung des Tony-Stark-Schemas – ein arrogantes Genie, das Demut nicht durch Technologie, sondern durch die Hingabe an etwas Größeres lernt. Die Verfolgungsjagden in Spiegeldimensionen, bei denen sich ganze Stadtviertel in sich zusammenfalten, gehören zu den formal innovativsten Szenen des Franchise. Es ist der Film, der dem MCU die Tür zu Magie, Dimensionen und schließlich zum Multiversum öffnete.",
+    "mcuPlacement": "Doctor Strange spielt in den Jahren 2016–2017 und steht an Position 64 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken als Vorboten für die folgenden Ereignisse."
   },
 
   {
@@ -584,11 +584,11 @@ window.MOVIES = [
     "duration": "1h 48 m",
     "source": "https://marvelwatchlist.com/movies/deadpool/",
     "poster": "assets/posters/image36.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Die Vorgeschichte des ehemaligen Special-Forces-Soldaten und Söldners Wade Wilson, der nach einem missglückten Experiment, das ihm übermenschliche Heilkräfte verleiht, das Alter Ego Deadpool annimmt. Bewaffnet mit seinen neuen Fähigkeiten und einem düsteren, verdrehten Sinn für Humor jagt Deadpool den Mann, der sein Leben beinahe zerstört hat.",
+    "watchNote": "Schaut es euch vor Deadpool & Wolverine an.",
+    "notice": "Wade Wilsons Ursprung als Deadpool. Deadpool & Wolverine (unbedingt sehenswert) ist die direkte Folge davon – ihr werdet ihn viel mehr zu schätzen wissen, nachdem ihr das hier gesehen habt.",
+    "mcuImportance": "Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "mcuPlacement": "Deadpool brach mit der ungeschriebenen Regel des  Superheldenfilms bezüglich des Tons und kam damit durch. Ryan Reynolds hatte die Figur fast ein Jahrzehnt lang weiterentwickelt, nachdem X-Men Origins das Konzept praktisch unterdrückt hatte. Das Ergebnis dieser Beharrlichkeit ist ein Film, der genau weiß, was er parodiert, und dabei trotzdem wirklich witzig ist, anstatt sich nur selbstironisch zu geben. Die R-Freigabe zwang jede kreative Entscheidung – Humor, Gewalt und Charakterzeichnung – sich ihren Platz zu verdienen, anstatt sich auf die vom Franchise vorgegebene Sicherheit zu verlassen. Sein Einspielergebnis veränderte nachhaltig die Herangehensweise der Studios an  Superheldenprojekte für Erwachsene ."
   },
 
   {
@@ -600,11 +600,11 @@ window.MOVIES = [
     "duration": "2h 17m",
     "source": "https://marvelwatchlist.com/movies/logan/",
     "poster": "assets/posters/image37.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "In naher Zukunft kümmert sich ein erschöpfter Logan in einem Versteck an der mexikanischen Grenze um den kranken Professor X. Doch Logans Versuch, sich vor der Welt und seinem Vermächtnis zu verbergen, wird durch die Ankunft eines jungen Mutanten, der von finsteren Mächten verfolgt wird, zunichtegemacht. ",
+    "watchNote": "Empfohlen vor Deadpool & Wolverine. Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Im Jahr 2029, in dem Mutanten fast ausgestorben sind: Ein gealterter Logan kümmert sich um Charles Xavier, bis ein junger Mutant auftaucht, der seinen Schutz braucht. Empfohlen vor Deadpool & Wolverine.",
+    "mcuImportance": "Logan bewies, dass das  Superhelden -Genre auch einen Film hervorbringen konnte, der sich eher wie ein Western von Sam Peckinpah als wie ein Blockbuster anfühlte. Hugh Jackmans siebzehnjähriger Auftritt als Wolverine wird in einem Film thematisiert, der Altern, Schmerz und Scheitern als seine eigentlichen Themen behandelt – die Gewalt der Mutanten bildet den Hintergrund, nicht den Kern. Die Vater-Tochter-Beziehung zwischen Logan und Laura ist der emotionale Motor, und die Actionsequenzen wirken nur deshalb so stark, weil die ruhigeren Szenen so gut funktionieren. Bis heute ist es der einzige  Superheldenfilm, der in der Award-Saison für sein Drehbuch ernsthafte Beachtung fand.",
+    "mcuPlacement": "Logan spielt im Jahr 2029 und steht an Position 75 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -616,11 +616,11 @@ window.MOVIES = [
     "duration": "1h 59m",
     "source": "https://marvelwatchlist.com/movies/deadpool-2/",
     "poster": "assets/posters/image38.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Der schlagfertige Söldner Deadpool kämpft gegen den bösen und mächtigen Cable und andere Schurken, um das Leben eines Jungen zu retten.",
+    "watchNote": "Schaut es euch vor Deadpool & Wolverine an. Eine Produktion von 20th Century Fox , die außerhalb der Marvel Studios entstand und daher einer separaten Kontinuität angehört. Sie wird hier aufgeführt, da sie Charaktere mit dem MCU teilt – ob Sie sie sehen möchten, bleibt Ihnen überlassen.",
+    "notice": "Deadpool tritt gegen Cable, einen Soldaten aus der Zukunft, an, um einen jungen Mutanten zu beschützen, und stellt dabei sein eigenes Team zusammen. Dies begründet das Thema der Wahlfamilie, das sich auch in „Deadpool & Wolverine“ wiederfindet.",
+    "mcuImportance": "Die Fortsetzung verdoppelt das Ensemble und schärft die Selbstironie, ohne die emotionale Direktheit des Originals einzubüßen. Die Einführung von Cable bringt einen echten Gegenpol – einen Charakter, der das Genre völlig ernst nimmt, während Deadpool es demontiert – und die Spannung zwischen ihren Herangehensweisen trägt die dramatische Wucht des Films. Die Rekrutierungssequenz für die X-Force ist eine der witzigsten Parodien auf ein  Superhelden -Ensemble, die je auf der Leinwand zu sehen waren. Sie bewies außerdem, dass der erste Film keine bloße Neuheit war: Das Format hatte genug Tiefe, um eine Fortsetzung zu tragen.",
+    "mcuPlacement": "Deadpool 2 spielt im Jahr 2018 und steht an Position 76 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist empfehlenswert – man kann ihn zwar überspringen, verpasst aber etwas. Die Filme in chronologischer Reihenfolge anzusehen, bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -632,11 +632,11 @@ window.MOVIES = [
     "duration": "2h 10m",
     "source": "https://marvelwatchlist.com/movies/thor-ragnarok/",
     "poster": "assets/posters/image39.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Thor ist auf der anderen Seite des Universums gefangen und befindet sich in einem Wettlauf gegen die Zeit, um nach Asgard zurückzukehren und Ragnarök, die Zerstörung seiner Heimatwelt und das Ende der asgardischen Zivilisation, durch die Hand einer mächtigen neuen Bedrohung, der rücksichtslosen Hela, zu verhindern.",
+    "watchNote": "Stoppen Sie vor der Szene nach dem Abspann, die direkt vor Infinity War kommt. Springen Sie dann zur Szene ganz am Ende, die hierher gehört.",
+    "notice": "Thor, gefangen auf einem fernen Planeten, eilt zurück nach Asgard, bevor Hela, die Göttin des Todes, Ragnarök auslöst. Dort trifft er wieder auf den Hulk. Thor wird am Tag des Jüngsten Gerichts dabei sein.",
+    "mcuImportance": "Ragnarok rettete die Thor-Reihe, indem er alle Fehler der ersten beiden Teile eingestand. Taika Waititi verabschiedete sich vom Shakespeare-artigen Epos und ersetzte es durch absurden Humor, leuchtende Farben und eine Sci-Fi-Ästhetik der 80er-Jahre, die Asgard wieder fremdartig wirken ließ. Cate Blanchetts Hela ist die visuell beeindruckendste Schurkin der dritten Phase, und die Gladiatorenkämpfe verliehen den Filmen ihre erste wirklich originelle Actionsprache. Der Film führte außerdem Korg ein und untermauerte die These, dass Regisseure mit einer unverwechselbaren Handschrift ein schwächelndes Sub-Franchise retten können. ",
+    "mcuPlacement": "Thor: Ragnarok spielt im Jahr 2017 und steht an Position 81 von 140 in der chronologischen Reihenfolge der MCU-Filme. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -648,11 +648,11 @@ window.MOVIES = [
     "duration": "0h 4m",
     "source": "https://marvelwatchlist.com/movies/team-darryl/",
     "poster": "assets/posters/image40.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Frisch nach seiner Absetzung als Herrscher von Sakaar macht sich der Großmeister auf den Weg zur Erde, um ein neues Leben zu beginnen. Seit Thor Australien verlassen hat, ist über ein Jahr vergangen, und Darryl hat Schwierigkeiten, seine Miete zu bezahlen. Nun braucht er einen neuen Mitbewohner, der ihm hilft, die monatlichen Zahlungen zu leisten. Zu Darryls Pech war der Großmeister der Einzige, der auf seine Anzeige „Mitbewohner gesucht“ geantwortet hat, und da es keine andere Möglichkeit gibt, zieht der Großmeister ein.",
+    "watchNote": "Kurzkomödie – kann übersprungen werden.",
+    "notice": "Der Großmeister (aus Ragnarok) wird Darryls neuer Mitbewohner auf der Erde. Komisch – keine Auswirkungen auf die Handlung. ",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "Team Darryl steht an Position 82 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Der Film ist optional – er kann übersprungen werden, ohne dass die Haupthandlung beeinträchtigt wird. Die chronologische Reihenfolge bietet das stimmigste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Geschichte des folgenden Films weiterführen. "
   },
 
   {
@@ -664,11 +664,11 @@ window.MOVIES = [
     "duration": "1h 58m",
     "source": "https://marvelwatchlist.com/movies/ant-man-and-the-wasp/",
     "poster": "assets/posters/image41.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Gerade als seine Zeit unter Hausarrest fast vorbei ist, setzt Scott Lang erneut seine Freiheit aufs Spiel, um Hope van Dyne und Dr. Hank Pym beim Eintauchen in die Quantenwelt zu helfen und gegen die Zeit und jede Erfolgsaussicht eine sehr gefährliche Rettungsmission zu vollbringen.",
+    "watchNote": "STOPP vor dem Abspann – die Abspannszene gehört DIREKT NACH Infinity War.",
+    "notice": "Scott Lang, Hope van Dyne und Hank Pym versuchen eine gefährliche Rettungsaktion im Quantenreich, während eine mysteriöse Gestalt namens Ghost Jagd auf ihre Technologie macht. Ghost wird in Doomsday mitspielen. Bleiben Sie bis zum Abspann dran.",
+    "mcuImportance": "Die Fortsetzung schlägt nach dem kosmischen Ausmaß von Infinity War bewusst einen Gang zurück: Es ist eine straff inszenierte Heist-Komödie um ein gestohlenes Labor in einem Miniaturkoffer, und das tut der Reihe gut. Evangeline Lillys Hope van Dyne wird endlich gleichberechtigt genannt, und der Film ist interessanter, wenn sie die Handlung vorantreibt, als wenn Scott die Hauptrolle spielt. Das Quantenreich, anfangs nur Kulisse aus den Comics, wird hier zu einem realen Ort, und das MCU sollte noch öfter darauf zurückkommen. Ghosts tragische Antagonie – er fügt anderen Schmerzen zu, während er nach einem Heilmittel sucht – macht den Film zum sympathischsten Bösewicht der Reihe seit Zemo.",
+    "mcuPlacement": "Ant-Man and the Wasp spielt im Jahr 2018 und steht an Position 86 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -680,9 +680,9 @@ window.MOVIES = [
     "duration": "0h 1m",
     "source": "https://marvelwatchlist.com/movies/thor-ragnarok-mid-credits-scene/",
     "poster": "assets/posters/image42.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Szene mitten im Abspann von Thor: Ragnarok. Sie spielt direkt vor Infinity War, also schaut sie euch dann an.",
+    "watchNote": "Schau nach Ragnarök.",
+    "notice": "Dies ist 1 Minute aus Thor: Ragnarok , daher hat es keine eigene Watchlist: Was der Film braucht, braucht diese Szene, und nichts weiter. ",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -696,11 +696,11 @@ window.MOVIES = [
     "duration": "2h 29m",
     "source": "https://marvelwatchlist.com/movies/avengers-infinity-war/",
     "poster": "assets/posters/image43.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Während die Avengers und ihre Verbündeten die Welt weiterhin vor Bedrohungen beschützen, die für einen einzelnen Helden zu groß sind, ist aus den kosmischen Schatten eine neue Gefahr aufgetaucht: Thanos. Dieser Despot von intergalaktischem Ruf will alle sechs Infinity-Steine ​​– Artefakte von unvorstellbarer Macht – sammeln und sie nutzen, um seinen verdrehten Willen der gesamten Realität aufzuzwingen. Alles, wofür die Avengers gekämpft haben, hat zu diesem Moment geführt – das Schicksal der Erde und der Existenz selbst war noch nie so ungewiss.",
+    "watchNote": "Schauen Sie sich den Hauptabspann an. Stoppen Sie vor der Szene nach dem Abspann, die nach der Szene mit Ant-Man und der Wespe folgt.",
+    "notice": "Thanos macht sich auf, alle sechs Infinity-Steine ​​zu sammeln, und jeder Avenger, Guardian und Verbündete stellt sich ihm entgegen. Der Film baut alles zuvor Erlebte darauf auf.",
+    "mcuImportance": "Infinity War revolutionierte das  Superhelden-Genre . Zehn Jahre lang standen die Helden im Mittelpunkt der Handlung; in diesem Film übernimmt der Bösewicht die Führung. Thanos ist kein klischeehafter Tyrann – er hat eine Philosophie, einen Plan und genug Leinwandpräsenz, um zum eigentlichen Protagonisten seines eigenen Films zu werden. Die Schlachten, die sich über Wakanda, Titan und die Weiten des Weltraums erstrecken, zählen noch immer zu den ambitioniertesten, die Marvel je auf die Leinwand gebracht hat.",
+    "mcuPlacement": "Avengers: Infinity War spielt im Jahr 2018 und steht an Position 87 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -728,9 +728,9 @@ window.MOVIES = [
     "duration": "0h 1m",
     "source": "https://marvelwatchlist.com/movies/avengers-infinity-war-post-credits-scene/",
     "poster": "assets/posters/image45.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Szene nach dem Abspann von Ant-Man and the Wasp. Sie gehört direkt nach Avengers: Infinity War, also schaut sie euch dann an.",
+    "watchNote": "Schau es dir direkt nach Infinity War an.",
+    "notice": "Dies sind 3 Minuten von Ant-Man and the Wasp , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht dieser Clip auch, und nichts weiter.",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -744,9 +744,9 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/captain-marvel-post-credits-scene/",
     "poster": "assets/posters/image4.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Szene nach dem Abspann von Captain Marvel. Sie passt direkt nach Avengers: Infinity War und leitet nahtlos zu Endgame über.",
+    "watchNote": "Jetzt ansehen – direkte Verbindung zum Endgame-Intro",
+    "notice": "Dies sind 2 Minuten Captain Marvel , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Szene, und nichts weiter. ",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -760,11 +760,11 @@ window.MOVIES = [
     "duration": "3h 2m",
     "source": "https://marvelwatchlist.com/movies/avengers-endgame/",
     "poster": "assets/posters/image46.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nach den verheerenden Ereignissen von Avengers: Infinity War liegt das Universum durch die Machenschaften des Wahnsinnigen Titanen Thanos in Trümmern. Mit der Hilfe ihrer verbliebenen Verbündeten müssen die Avengers sich ein letztes Mal versammeln, um Thanos' Taten rückgängig zu machen und die Ordnung im Universum endgültig wiederherzustellen – ungeachtet der möglichen Konsequenzen.",
+    "watchNote": "Planen Sie 3 Stunden ein.",
+    "notice": "Fünf Jahre nach Infinity War unternehmen die verbliebenen Avengers einen letzten Versuch, Thanos' Taten rückgängig zu machen. Der prägendste Film des MCU.",
+    "mcuImportance": "Endgame ist weniger ein konventioneller Film als vielmehr eine Versöhnung zwischen einer Filmreihe und ihrem Publikum. Jede der drei Stunden Laufzeit ist gut investiert, von einem bewusst zurückhaltenden Beginn bis hin zur größten Actionsequenz der Blockbuster-Geschichte. Was den Film so unvergesslich macht, ist nicht das Spektakel, sondern seine Tiefe: Er ist das Ergebnis von Charakterentwicklung aus 22 Filmen. Er ist bis heute der erfolgreichste Film aller Zeiten an den Kinokassen weltweit.",
+    "mcuPlacement": "Avengers: Endgame spielt in den Jahren 2018–2023 und steht an Position 89 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken als Vorboten der folgenden Ereignisse."
   },
 
   {
@@ -776,11 +776,11 @@ window.MOVIES = [
     "duration": "3h 5m",
     "source": "https://marvelwatchlist.com/movies/avengers-endgame-encore/",
     "poster": "assets/posters/image47.webp",
-    "description": "",
-    "watchNote": "",
+    "description": "Eine Kino-Wiederaufführung von Avengers: Endgame, die am 25. September 2026 mit einigen Minuten neuer Szenen startete; die meisten Szenen sind in IMAX- und Infinity-Vision-Vorführungen zu sehen. Die neuen Szenen leiten zu Avengers: Doomsday über und werden daher separat, direkt davor, aufgeführt. Wenn möglich, sehen Sie sich die Wiederholung nach Spider-Man: Brand New Day an. Die Handlung von Endgame selbst bleibt unverändert: Wenn Sie Endgame bereits gesehen haben, kennen Sie sie bereits.",
+    "watchNote": "Planen Sie gut 3 Stunden ein. Die Handlung ist ähnlich wie bei Avengers: Endgame. Wenn möglich, sehen Sie den Film nach Brand New Day. Die neuen Szenen leiten zu Doomsday über und werden separat, kurz davor, aufgeführt.",
     "notice": "",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "Avengers: Endgame Encore spielt im Zeitraum 2018–2023 und steht an Position 90 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist optional – er kann übersprungen werden, ohne dass die Haupthandlung beeinträchtigt wird. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -792,11 +792,11 @@ window.MOVIES = [
     "duration": "5h 22m",
     "source": "https://marvelwatchlist.com/movies/wandavision-season-1/",
     "poster": "assets/posters/image48.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Wanda Maximoff und Vision – zwei Wesen mit Superkräften, die ein idealisiertes Vorstadtleben führen – beginnen zu ahnen, dass nicht alles so ist, wie es scheint.",
+    "watchNote": "Bleiben Sie bis zum Abspann der neunten Folge dran.",
+    "notice": "Wanda Maximoff und Vision führen ein idyllisches Sitcom-Leben in einer Kleinstadt, bis sie beginnen zu ahnen, dass nicht alles so ist, wie es scheint. Die Grundlage für „Multiverse of Madness“.",
+    "mcuImportance": "Die erste Marvel-Serie auf Disney+ ist formal immer noch die gewagteste – eine Geschichte, erzählt im Stil amerikanischer Sitcoms der 1950er- bis 2010er-Jahre, mit einem unterschwelligen Geheimnis, das die Serie nach und nach enthüllt. Elizabeth Olsens Leistung ist die beste, die das MCU je fürs Fernsehen hervorgebracht hat, und die Art und Weise, wie die Serie ihr Geheimnis unter der Genreparodie ans Licht bringt, ist von wahrer Eleganz. Der abrupte Wechsel im Finale zu einer konventionellen Superhelden-Konfrontation ist nach dem Ehrgeiz der vorherigen Episoden eine strukturelle Enttäuschung, doch die Serie hat endgültig bewiesen, dass das Fernsehformat Marvel Erzählmöglichkeiten bietet, die im Kino nicht gegeben waren.",
+    "mcuPlacement": "WandaVision (Staffel 1) spielt im Jahr 2023 und steht an Position 91 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Serie ist als „Essential“ eingestuft, da spätere MCU-Filme darauf aufbauen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen fortführen. "
   },
 
   {
@@ -808,9 +808,9 @@ window.MOVIES = [
     "duration": "0h 2m",
     "source": "https://marvelwatchlist.com/movies/wandavision-ep-9-mid-credit-scene/",
     "poster": "assets/posters/image48.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Szene nach dem Abspann des WandaVision-Finales. Sie leitet zu Doctor Strange in the Multiverse of Madness über.",
+    "watchNote": "Die Szene mitten im Abspann von Folge 9. Schau sie dir an, nachdem du die Folge beendet hast.",
+    "notice": "Dies sind 2 Minuten aus WandaVision (Staffel 1) , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht dieser Clip auch, und nichts weiter. ",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -824,11 +824,11 @@ window.MOVIES = [
     "duration": "5h 2m",
     "source": "https://marvelwatchlist.com/movies/the-falcon-and-the-winter-soldier-season-1/",
     "poster": "assets/posters/image49.webp",
-    "description": "",
+    "description": "Nach den Ereignissen von „Avengers: Endgame“ begeben sich Falcon, Sam Wilson und der Winter Soldier, Bucky Barnes, auf ein globales Abenteuer, das ihre Fähigkeiten und ihre Geduld auf die Probe stellt.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Nach „Endgame“ tun sich Sam Wilson und Bucky Barnes zusammen. Sam überlegt, was Steve Rogers' Schild bedeutet und wer ihn tragen soll. Die Geschichte wird in „Brave New World“ fortgesetzt. Sam ist für „Doomsday“ bestätigt.",
+    "mcuImportance": "Die Serie nutzt ihr sechsteiliges Format, um zu ergründen, was es für Sam Wilson bedeuten würde, Captain Americas Schild zu tragen – nicht als symbolische Geste, sondern als politischer Akt in einem Land mit einer spezifischen Geschichte schwarzer Männer in nationalen Machtpositionen. Isaiah Bradleys Geschichte ist die direkteste Auseinandersetzung des MCU mit der amerikanischen Rassengeschichte. Die „Flag Smashers“, eine Bewegung von Menschen, die nach „Avengers: Endgame“ vertrieben wurden, sind die strukturell sympathischsten Antagonisten des MCU – ihr Unmut ist berechtigt, selbst wenn ihre Methoden es nicht sind.",
+    "mcuPlacement": "„The Falcon and the Winter Soldier“ (Staffel 1) spielt im Jahr 2024 und steht an Position 92 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Staffel ist als essentiell eingestuft, da spätere MCU-Titel darauf aufbauen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen weiterführen. "
   },
 
   {
@@ -840,11 +840,11 @@ window.MOVIES = [
     "duration": "4h 46m",
     "source": "https://marvelwatchlist.com/movies/loki-season-1/",
     "poster": "assets/posters/image50.webp",
-    "description": "",
+    "description": "Nach dem Diebstahl des Tesserakts während der Ereignisse von „Avengers: Endgame“ wird eine alternative Version von Loki zur mysteriösen Zeitvariantenbehörde gebracht, einer bürokratischen Organisation außerhalb von Zeit und Raum, die die Zeitlinie überwacht. Sie stellen Loki vor die Wahl: Entweder er riskiert, aufgrund seiner „Zeitvariante“ aus der Existenz getilgt zu werden, oder er hilft, die Zeitlinie zu reparieren und eine größere Bedrohung abzuwenden.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Eine Version von Loki wird von der Time Variance Authority (TVA), die eine einzige Heilige Zeitlinie bewacht, verhaftet und gezwungen, bei der Jagd auf eine gefährliche Variante zu helfen. Dies führt die TVA und die Multiversum-Ideen ein, auf denen Doomsday aufbaut.",
+    "mcuImportance": "Die erste Staffel von Loki führte die Time Variance Authority und das Multiversum als zentrale Mythologie der vierten Phase des Marvel Cinematic Universe ein und gab der Figur ihren eigenen Handlungsbogen in einem Spionage-Krimi-Gerüst, das alle Erwartungen an eine Loki-Serie auf den Kopf stellte. Sophia Di Martinos Sylvie ist die stärkste Originalfigur, die je für Disney+ geschaffen wurde, und das Finale der ersten Staffel legt mehr Grundstein für das MCU als jede andere Folge der vierten Phase. Die zweite Staffel führt Lokis Geschichte zu einem emotional, aber weniger technisch befriedigenden Abschluss. ",
+    "mcuPlacement": "Loki (Staffel 1) steht in der chronologischen Reihenfolge der MCU-Geschichten an Position 93 von 140. Die Staffel ist als essentiell eingestuft, da spätere MCU-Titel darauf aufbauen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen weiterführen."
   },
 
   {
@@ -856,9 +856,9 @@ window.MOVIES = [
     "duration": "0h 4m",
     "source": "https://marvelwatchlist.com/movies/peter-s-to-do-list/",
     "poster": "assets/posters/image51.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Am Vorabend seiner Abreise nach Europa teilt Peter Parker Ned Leeds mit, dass er vor ihrer Abreise noch einiges zu erledigen habe.",
+    "watchNote": "Ausschnitt aus „Far From Home“ – vier Minuten Filmmaterial wurden herausgeschnitten. Bitte zusammen mit dem Film ansehen.",
+    "notice": "Peter Parkers banale To-do-Liste nach Endgame. Vier Minuten, und sie liegt genau zwischen Endgame und Far From Home. Dies sind 4 Minuten aus Spider-Man: Far From Home , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Szene, und nichts weiter.",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -872,11 +872,11 @@ window.MOVIES = [
     "duration": "2h 9m",
     "source": "https://marvelwatchlist.com/movies/spider-man-far-from-home/",
     "poster": "assets/posters/image52.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Peter Parker und seine Freunde unternehmen eine Sommerreise durch Europa. Doch von Erholung können sie kaum träumen – Peter muss Nick Fury helfen, das Geheimnis der Kreaturen zu lüften, die auf dem gesamten Kontinent Naturkatastrophen und Zerstörung anrichten.",
+    "watchNote": "Abspann ansehen.",
+    "notice": "Peter Parkers erstes Abenteuer nach Endgame: Eine Klassenfahrt nach Europa entwickelt sich für Nick Fury und einen neuen Helden namens Mysterio zu einer Mission. Führt zu No Way Home.",
+    "mcuImportance": "„Far From Home“ hatte die schwierigste Aufgabe im MCU: die erste Geschichte nach „Endgame“ zu erzählen, mit einem Teenager, der noch nicht weiß, was aus ihm werden soll. Eine Schulfahrt quer durch Europa verleiht dem Film die unbeschwerteste Atmosphäre aller MCU-Filme, Jake Gyllenhaals Mysterio taucht als neuer Verbündeter auf, und die Action in Venedig, Prag und London ist visuell die einfallsreichste der Spider-Man-Filme. Unbedingt bis zum Abspann warten – eine der wichtigsten Szenen der gesamten Reihe.",
+    "mcuPlacement": "Spider-Man: Far From Home spielt im Jahr 2024 und steht an Position 97 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -888,9 +888,9 @@ window.MOVIES = [
     "duration": "0h 3m",
     "source": "https://marvelwatchlist.com/movies/black-widow-post-credit-scene/",
     "poster": "assets/posters/image53.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Post-Credit-Szene von Black Widow. Sie gehört direkt vor Hawkeye und leitet nahtlos in diesen über.",
+    "watchNote": "Jetzt ansehen – richtet Hawkeye direkt ein",
+    "notice": "Dies sind 3 Minuten von Black Widow , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Szene, und nichts weiter.",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -904,11 +904,11 @@ window.MOVIES = [
     "duration": "4h 39m",
     "source": "https://marvelwatchlist.com/movies/hawkeye-season-1/",
     "poster": "assets/posters/image54.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Der ehemalige Avenger Clint Barton hat eine scheinbar einfache Mission: Weihnachten bei seiner Familie verbringen. Gelingt das? Vielleicht mit der Hilfe von Kate Bishop, einer 22-jährigen Bogenschützin, die davon träumt, eine Superheldin zu werden. Die beiden müssen zusammenarbeiten, als eine Gestalt aus Bartons Vergangenheit droht, weit mehr als nur die Weihnachtsstimmung zu zerstören.",
+    "watchNote": "Clint Barton möchte einfach nur Weihnachten zu Hause verbringen, bis Kate Bishop, eine junge Bogenschützin, die ihn verehrt, ihn in einen Fall verwickelt, der mit seiner Vergangenheit zusammenhängt. Außerdem wird Maya Lopez eingeführt, die später zu Echo führt.",
+    "notice": "Die Hawkeye-Serie ist die MCU-Produktion mit dem deutlichsten Weihnachts-Flair und die realistischste New Yorker Straßengeschichte. Sie nutzt die Struktur des fünftägigen Weihnachts-Countdowns, um eine wöchentliche Krimiserie mit Superhelden zu inszenieren. Hailee Steinfelds Kate Bishop ist der größte kreative Erfolg der Serie – eine Figur, die zwar nicht Clint Bartons Trauma, aber all seine Fähigkeiten besitzt und deren Bewunderung für ihren Mentor die Beziehung beider Seiten verkompliziert. Die „Tracksuit Mafia“ und Alaqua Cox als Maya Lopez, die später ihre eigene Serie „Echo“ bekam, verleihen der Serie eine kriminelle Straßenwelt, die an die Netflix-Ära erinnert.",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "Hawkeye (Staffel 1) spielt im Jahr 2024 und steht an Position 99 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Staffel ist als essentiell eingestuft, da spätere MCU-Titel darauf aufbauen. Das Ansehen in chronologischer Reihenfolge bietet das stimmigste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen fortführen."
   },
 
   {
@@ -920,11 +920,11 @@ window.MOVIES = [
     "duration": "2h 12m",
     "source": "https://marvelwatchlist.com/movies/shang-chi-and-the-legend-of-the-ten-rings/",
     "poster": "assets/posters/image55.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Shang-Chi muss sich seiner Vergangenheit stellen, von der er glaubte, sie hinter sich gelassen zu haben, als er in die Fänge der mysteriösen Zehn-Ringe-Organisation gerät.",
+    "watchNote": "Abspann ansehen.",
+    "notice": "Shang-Chi wird zurück in die Welt der Zehn Ringe, der Organisation seines Vaters, und in die Vergangenheit gezogen, die er hinter sich lassen wollte. Shang-Chi ist für Doomsday bestätigt.",
+    "mcuImportance": "Shang-Chi führte eine für das MCU bis dahin unbekannte Bildsprache ein, die sich an Wuxia-Filmen und chinesischer Folklore orientierte und eine Ästhetik schuf, die sich deutlich von den europäischen und amerikanischen Genre-Vorlagen des Franchise abhob. Die Eröffnungsszene im Buskampf definierte neu, wie eine MCU-Actionsequenz im kleineren, bodenständigen Maßstab aussehen konnte – ganz auf Choreografie und Körpersprache, ohne CGI-Spektakel. Tony Leungs Darstellung von Xu Wenwu ist der nuancierteste Antagonist des Franchise seit Loki: ein Mann, dessen Fähigkeit zu Gewalt und Liebe wahrhaft untrennbar miteinander verbunden ist.",
+    "mcuPlacement": "„Shang-Chi and the Legend of the Ten Rings“ spielt im Jahr 2024 und steht an Position 101 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken in die folgenden Ereignisse hinein. "
   },
 
   {
@@ -936,11 +936,11 @@ window.MOVIES = [
     "duration": "2h 28m",
     "source": "https://marvelwatchlist.com/movies/spider-man-no-way-home/",
     "poster": "assets/posters/image56.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Peter Parker wird enttarnt und kann sein normales Leben nicht länger von den Gefahren des Superheldendaseins trennen. Als er Doctor Strange um Hilfe bittet, spitzt sich die Lage noch weiter zu und zwingt ihn, die wahre Bedeutung von Spider-Man zu entdecken.",
+    "watchNote": "Schau dir zuerst die früheren Spider-Man-Filme an.",
+    "notice": "Nachdem seine Identität der Welt enthüllt wurde, bittet Peter Parker Doctor Strange um Hilfe, und der darauf folgende Zauber öffnet das Tor zum Multiversum. Eines der größten Crossover des MCU.",
+    "mcuImportance": "„No Way Home“ ist der bisher strukturell ambitionierteste Spider-Man-Film. Als ein Zauber, der Peters Identität auslöschen soll, schiefgeht, tauchen Schurken aus früheren Spider-Man-Filmen im MCU auf. Der Film nutzt sie nicht als bloßen Gag, sondern um die Frage nach dem Preis des Spider-Man-Seins zu stellen. Willem Dafoes Green Goblin und Alfred Molinas Doctor Octopus erhalten echte Handlungsstränge statt nur Cameo-Auftritte, und der Film geht die schwierigsten Entscheidungen an, die ihm zur Verfügung standen.",
+    "mcuPlacement": "Spider-Man: No Way Home spielt im Jahr 2024 und steht an Position 104 von 140 in der chronologischen Reihenfolge des MCU. Er ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -952,11 +952,11 @@ window.MOVIES = [
     "duration": "2h 6m",
     "source": "https://marvelwatchlist.com/movies/doctor-strange-multiverse-of-madness/",
     "poster": "assets/posters/image57.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Doctor Strange durchquert mit Hilfe alter und neuer mystischer Verbündeter die verwirrenden und gefährlichen alternativen Realitäten des Multiversums, um sich einem mysteriösen neuen Gegner zu stellen.",
+    "watchNote": "Doctor Strange reist durch das Multiversum, um eine junge Frau zu beschützen, die zwischen den Universen reisen kann, und wendet sich an Wanda Maximoff, um Hilfe zu erhalten.",
+    "notice": "Sam Raimis Beitrag zur Strange-Reihe ist der stilistisch markanteste MCU-Film seit Ragnarok – die von ihm eingeführte Horrorfilm-Grammatik (schnelle Schnitte, abrupte Zooms, dämonische Besessenheit) ist unverkennbar und erzeugt die wahrhaft furchteinflößendsten Szenen des Franchise. Elizabeth Olsens Wanda Maximoff knüpft nahtlos an WandaVision an, und der Film nimmt ihre Geschichte ernst, anstatt sie als Nebensache zu behandeln. Xochitl Gomez' America Chavez, eine Teenagerin, die zwischen Universen reisen kann, verleiht dem Multiversum ein menschliches Gesicht.",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "„Doctor Strange in the Multiverse of Madness“ spielt im Jahr 2024 und steht an Position 108 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -968,11 +968,11 @@ window.MOVIES = [
     "duration": "4h 13m",
     "source": "https://marvelwatchlist.com/movies/ms-marvel-season-1/",
     "poster": "assets/posters/image58.webp",
-    "description": "",
+    "description": "Kamala Khan ist eine Musterschülerin, begeisterte Gamerin und leidenschaftliche Fanfiction-Autorin. Sie hegt eine besondere Vorliebe für  Superhelden , insbesondere für Captain Marvel. Doch sie hat Schwierigkeiten, sich zu Hause und in der Schule einzuleben – bis sie Superkräfte wie ihre Idole erhält. Mit Superkräften ist das Leben doch viel einfacher, oder?",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Kamala Khan, eine Teenagerin aus Jersey City und glühender Captain-Marvel-Fan, erhält durch ein Familienarmband eigene Superkräfte. Dies führt zu „The Marvels“.",
+    "mcuImportance": "Die Kamala-Khan-Ursprungsserie ist die kulturell spezifischste  Superhelden -Einführung im MCU – die Identität der südasiatisch-muslimischen Diaspora ist das eigentliche Thema der Geschichte, nicht nur der Hintergrund. Die Handlung um die Teilung Indiens in den mittleren Episoden, die die Vergangenheit von Kamalas Großmutter mit dem Ursprung ihrer Kräfte verbindet, ist das emotional packendste historische Material, das das Franchise je für das Fernsehen produziert hat. Iman Vellanis Darstellung trägt die Serie mit ihrer authentischen Ausstrahlung, die nicht gespielt wirkt – sie ist, den meisten Berichten zufolge, im wahren Leben genauso begeistert von Marvel-Comics wie die Figur, die sie verkörpert.",
+    "mcuPlacement": "Die erste Staffel von Ms. Marvel spielt im Jahr 2025 und steht an Position 110 von 140 in der chronologischen Reihenfolge des MCU. Sie ist als essentiell eingestuft, da spätere MCU-Titel darauf aufbauen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen fortführen."
   },
 
   {
@@ -984,11 +984,11 @@ window.MOVIES = [
     "duration": "1h 59m",
     "source": "https://marvelwatchlist.com/movies/thor-love-and-thunder/",
     "poster": "assets/posters/image59.webp",
-    "description": "",
+    "description": "Nachdem sein Ruhestand von Gorr, dem Götterschlächter, einem galaktischen Killer, der die Götter auslöschen will, jäh unterbrochen wird, bittet Thor Odinson König Walküre, Korg und seine Ex-Freundin Jane Foster, die nun als Mächtiger Thor Mjölnir schwingt, um Hilfe. Gemeinsam begeben sie sich auf ein gefährliches kosmisches Abenteuer, um das Geheimnis von Gorrs Rachefeldzug zu lüften und ihn aufzuhalten, bevor es zu spät ist.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Thors Ruhestand wird von Gorr dem Götterschlächter jäh unterbrochen, und er verbündet sich mit Walküre, Korg und Jane Foster, die nun als Mächtiger Thor Mjölnir schwingt. Thor wird am Tag des Jüngsten Gerichts auftreten.",
+    "mcuImportance": "Taika Waititis zweiter Thor-Film versucht, an den Erfolg von „Thor: Ragnarok“ anzuknüpfen und gleichzeitig eine emotional komplexere Geschichte über Glauben und das Schweigen der Götter zu erzählen. Dieser Balanceakt gelingt jedoch nicht immer. Christian Bales Gorr, der Götterschlächter, ist der visuell bedrohlichste Bösewicht der vierten Phase, und die Schwarz-Weiß-Sequenz „Ewigkeit“ zählt zu den eindrucksvollsten Bildern, die Waititi je geschaffen hat. Die Rückkehr von Jane Foster als Thor ist der wichtigste erzählerische Schritt des Films, obwohl ihre Entwicklung zu kurz kommt.",
+    "mcuPlacement": "Thor: Love and Thunder spielt im Jahr 2025 und steht an Position 111 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films wirken als Vorboten der folgenden Ereignisse."
   },
 
   {
@@ -1000,11 +1000,11 @@ window.MOVIES = [
     "duration": "2h 41m",
     "source": "https://marvelwatchlist.com/movies/black-panther-wakanda-forever/",
     "poster": "assets/posters/image60.webp",
-    "description": "",
+    "description": "Königin Ramonda, Shuri, M'Baku, Okoye und die Dora Milaje kämpfen nach dem Tod von König T'Challa darum, ihr Land vor den einmischenden Weltmächten zu schützen. Während die Wakandaner sich auf ein neues Kapitel vorbereiten, müssen die Helden mit der Hilfe von Kriegshund Nakia und Everett Ross zusammenhalten und einen neuen Weg für das Königreich Wakanda beschreiten.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Wakanda trauert um König T'Challa und verteidigt sich gleichzeitig gegen die Weltmächte und das verborgene Unterwasserkönigreich Talokan unter der Führung von Namor. Shuri und Namor werden beide am Tag des Jüngsten Gerichts teilnehmen.",
+    "mcuImportance": "Die Fortsetzung, die im Schatten von Chadwick Bosemans Tod entstand, thematisiert Trauer sowohl als zentrales Thema als auch als prägende Produktionsrealität. Das Ergebnis ist der emotional ehrlichste Film der Reihe seit „Avengers: Endgame“. Angela Bassetts Ramonda und Letitia Wrights Shuri tragen die Trauer des Films, indem sie auf den Verlust mit gegensätzlichen Impulsen reagieren – die eine mit Weisheit, die andere mit Wut. Die Einführung von Namor und Talokan als Parallele zu Wakandas isolationistischer Geschichte ist der intellektuell anspruchsvollste Schritt des Films, und die Unterwasserzivilisation, dargestellt in einer von Maya und Azteken beeinflussten Ästhetik, zählt zu den visuell markantesten Errungenschaften des Franchises im Bereich Worldbuilding.",
+    "mcuPlacement": "Black Panther: Wakanda Forever spielt im Jahr 2025 und steht an Position 112 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -1016,11 +1016,11 @@ window.MOVIES = [
     "duration": "2h 4m",
     "source": "https://marvelwatchlist.com/movies/ant-man-and-the-wasp-quantumania/",
     "poster": "assets/posters/image61.webp",
-    "description": "",
+    "description": "Die Superhelden-Partner Scott Lang und Hope van Dyne erkunden zusammen mit Hopes Eltern Janet van Dyne und Hank Pym sowie Scotts Tochter Cassie Lang das Quantenreich, begegnen seltsamen neuen Kreaturen und begeben sich auf ein Abenteuer, das sie über die Grenzen dessen hinausführt, was sie für möglich gehalten hatten.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Scott, Hope, Hank, Janet und Cassie werden in die Quantenebene gezogen, wo sie Kang dem Eroberer begegnen. Kang wird in den Filmen eingeführt. Bleiben Sie bis zum Abspann dran.",
+    "mcuImportance": "Der dritte Ant-Man-Film lässt den kleinsten Helden der Reihe gegen ihre größte Bedrohung antreten – Kang den Eroberer, den MCU-Bösewicht auf dem Niveau von Thanos' Nachfolger. Diese ungleiche Paarung ist sowohl der Reiz als auch das zentrale Problem des Films. Jonathan Majors' Darstellung verleiht einer Figur, die im gesamten Multiversum als glaubwürdige Gefahr wahrgenommen werden muss, eine authentische Bedrohlichkeit. Dies gelingt dem Film in den ruhigeren Szenen besser als im Spektakel. Die Darstellung des Quantenreichs als vollständig realisierte Umgebung anstelle eines bloßen Korridors ist die bedeutendste visuelle Erweiterung innerhalb der Sub-Franchise.",
+    "mcuPlacement": "Ant-Man and the Wasp: Quantumania spielt im Jahr 2026 und steht an Position 120 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -1032,11 +1032,11 @@ window.MOVIES = [
     "duration": "1h 45m",
     "source": "https://marvelwatchlist.com/movies/the-marvels/",
     "poster": "assets/posters/image62.webp",
-    "description": "",
+    "description": "Als Carol im Rahmen ihrer Aufgaben zu einem anomalen Wurmloch gerät, das mit einem Kree-Revolutionär in Verbindung steht, verflechten sich ihre Kräfte mit denen der Jersey-City-Superfan Kamala Khan, alias Ms. Marvel, und ihrer entfremdeten Nichte, der SABER-Astronautin Captain Monica Rambeau. Gemeinsam muss dieses ungleiche Trio zusammenarbeiten, um das Universum zu retten.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Carol Danvers, Kamala Khan und Monica Rambeau erleben, wie ihre Kräfte miteinander verstrickt sind, weshalb sie jedes Mal die Plätze tauschen, wenn sie ihre Kräfte einsetzen. Bleiben Sie bis zum Abspann dran.",
+    "mcuImportance": "Die Fortsetzung von Captain Marvel wechselt zwischen drei Charakteren, deren Kräfte quantenmechanisch miteinander verschränkt sind. Dieses Konzept führt zu der formal innovativsten Action-Choreografie des Franchise seit Jahren – die Szenenwechsel im ersten Akt sind eine wahrhaft frische visuelle Idee. Die Chemie zwischen Brie Larson, Teyonah Parris und Iman Vellani ist das stärkste Argument für den Film und funktioniert auch dann, wenn die Handlung nicht immer ganz so überzeugend ist. Es ist der kürzeste MCU-Film seit Thor und der spielerischste Beitrag der fünften Phase, doch die Einspielergebnisse bestätigen, dass die Bindung des Publikums zu Carol Danvers weiterhin ein Problem darstellt.",
+    "mcuPlacement": "„The Marvels“ spielt im Jahr 2026 und steht an Position 124 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -1048,11 +1048,11 @@ window.MOVIES = [
     "duration": "4h 57m",
     "source": "https://marvelwatchlist.com/movies/loki-season-2/",
     "poster": "assets/posters/image50.webp",
-    "description": "",
+    "description": "Nach dem Diebstahl des Tesserakts während der Ereignisse von „Avengers: Endgame“ wird eine alternative Version von Loki zur mysteriösen Zeitvariantenbehörde gebracht, einer bürokratischen Organisation außerhalb von Zeit und Raum, die die Zeitlinie überwacht. Sie stellen Loki vor die Wahl: Entweder er riskiert, aufgrund seiner „Zeitvariante“ aus der Existenz getilgt zu werden, oder er hilft, die Zeitlinie zu reparieren und eine größere Bedrohung abzuwenden. ",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Loki und seine Verbündeten versuchen verzweifelt, die Time Variance Authority zu retten, während die Zeitlinie auseinanderzubrechen droht. Dies ist von entscheidender Bedeutung für das Multiversum, in dem Doomsday stattfindet.",
+    "mcuImportance": "Die erste Staffel von Loki führte die Time Variance Authority und das Multiversum als zentrale Mythologie der vierten Phase des Marvel Cinematic Universe ein und gab der Figur ihren eigenen Handlungsbogen in einem Spionage-Krimi-Gerüst, das alle Erwartungen an eine Loki-Serie auf den Kopf stellte. Sophia Di Martinos Sylvie ist die stärkste Originalfigur, die je für Disney+ geschaffen wurde, und das Finale der ersten Staffel legt mehr Grundstein für das MCU als jede andere Folge der vierten Phase. Die zweite Staffel führt Lokis Geschichte zu einem emotional, aber weniger technisch befriedigenden Abschluss.",
+    "mcuPlacement": "Loki (Staffel 2) steht in der chronologischen Reihenfolge der MCU-Geschichten an Position 126 von 140. Die Staffel ist als essentiell eingestuft, da spätere MCU-Titel darauf aufbauen. Die chronologische Reihenfolge bietet das stimmigste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in den folgenden Filmen weiterführen."
   },
 
   {
@@ -1064,11 +1064,11 @@ window.MOVIES = [
     "duration": "2h 8m",
     "source": "https://marvelwatchlist.com/movies/deadpool-wolverine/",
     "poster": "assets/posters/image63.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Der lustlose Wade Wilson fristet ein Dasein als Zivilist, nachdem er seine Zeit als moralisch flexibler Söldner Deadpool hinter sich gelassen hat. Doch als seine Heimatwelt vor einer existenziellen Bedrohung steht, muss Wade widerwillig wieder in seinen Anzug schlüpfen – an der Seite eines noch widerwilligeren Wolverine.",
+    "watchNote": "Um die volle Wirkung zu erzielen, sollten Sie vorher Logan ansehen.",
+    "notice": "Als sein Universum vor einer existenziellen Bedrohung steht, schlüpft Wade Wilson widerwillig wieder in seinen Anzug – an der Seite eines noch widerwilligeren Wolverine. Der Film, der die Welt der Fox X-Men ins MCU bringt.",
+    "mcuImportance": "Der Film, der den Fox-Marvel-Katalog offiziell ins MCU integrierte, ist gleichzeitig der erfolgreichste R-Rated-Film aller Zeiten. Was leicht zu reiner Nostalgie hätte verkommen können, wird durch die konsequente Fokussierung auf den emotionalen Kern gerettet: Wolverines Selbsthass und Deadpools Weigerung, diesen zu akzeptieren. Die Zuneigung zu den Fox-Filmen ist eher von Trauer als von purer Begeisterung geprägt. Hugh Jackmans Rückkehr als Wolverine ist deutlich besser, als man erwarten konnte. ",
+    "mcuPlacement": "Deadpool & Wolverine spielt im Jahr 2024 in einem Paralleluniversum und ist in der chronologischen Reihenfolge des MCU an Position 129 von 140. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films leiten die Geschichte des folgenden Films weiter. "
   },
 
   {
@@ -1080,11 +1080,11 @@ window.MOVIES = [
     "duration": "6h 19m",
     "source": "https://marvelwatchlist.com/movies/agatha-all-along-season-1/",
     "poster": "assets/posters/image64.webp",
-    "description": "",
+    "description": "Agatha Harkness versammelt einen Hexenzirkel und begibt sich auf den Weg, immer weiter den Hexenweg entlang.",
     "watchNote": "",
-    "notice": "",
+    "notice": "Agatha Harkness versammelt einen Hexenzirkel, um den Hexenweg zu beschreiten. Ein mysteriöser Teenager schließt sich ihnen an. Die Geschichte wird von WandaVision fortgesetzt. Es gibt keine bestätigte Verbindung zu Doomsday.",
     "mcuImportance": "",
-    "mcuPlacement": ""
+    "mcuPlacement": "Die erste Staffel von „Agatha All Along“ spielt im Jahr 2026 und steht an Position 130 von 140 in der chronologischen Reihenfolge des MCU. Sie ist als „Essential“ eingestuft, da spätere MCU-Titel darauf aufbauen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung – die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, wobei die Post-Credit-Szenen jedes Films die Handlung in die folgenden Filme einleiten."
   },
 
   {
@@ -1096,11 +1096,11 @@ window.MOVIES = [
     "duration": "1h 58m",
     "source": "https://marvelwatchlist.com/movies/captain-america-brave-new-world/",
     "poster": "assets/posters/image65.webp",
-    "description": "",
+    "description": "Nach einem Treffen mit dem neu gewählten US-Präsidenten Thaddeus Ross gerät Sam mitten in einen internationalen Zwischenfall. Er muss die Hintergründe einer finsteren globalen Verschwörung aufdecken, bevor der wahre Drahtzieher die ganze Welt in Rage versetzt.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Sam Wilson, nun Captain America, gerät nach einem Treffen mit dem neu gewählten Präsidenten Thaddeus Ross in einen internationalen Zwischenfall und muss die Drahtzieher entlarven. Sam wird am Donnerstag in „Doomsday“ mitspielen.",
+    "mcuImportance": "Der vierte Captain-America-Film positioniert Sam Wilson in einer geopolitischen Verschwörung, die stark an „The Winter Soldier“ erinnert, und führt gleichzeitig den Roten Hulk ein. Zudem wird die Spannung zwischen Rogers’ Vermächtnis und Wilsons eigener Autorität vertieft. Anthony Mackies erster Solo-Film als Captain America ist besonders in den Szenen stark, die die Bedeutung des Tragens des Schildes als Schwarzer im amerikanischen Politikbetrieb thematisieren. Harrison Fords Darstellung des Präsidenten verleiht dem Film eine unerwartete Wendung – weniger Superheldenfilm  , mehr Politthriller mit Kostümelementen – und seine Performance ist das Interessanteste am ganzen Film.",
+    "mcuPlacement": "Captain America: Brave New World spielt in den Jahren 2026–2027 und steht an Position 132 von 140 in der chronologischen Reihenfolge des MCU. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die die Haupthandlung des MCU verstehen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse. "
   },
 
   {
@@ -1112,11 +1112,11 @@ window.MOVIES = [
     "duration": "2h 7m",
     "source": "https://marvelwatchlist.com/movies/thunderbolts/",
     "poster": "assets/posters/image66.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Nachdem sie in eine Todesfalle geraten sind, müssen sieben desillusionierte Ausgestoßene eine gefährliche Mission antreten, die sie zwingt, sich den dunkelsten Ecken ihrer Vergangenheit zu stellen.",
+    "watchNote": "Schauen Sie sich den Haupttitel an. Stoppen Sie vor der Szene nach dem Abspann, die direkt vor dem Weltuntergang kommt.",
+    "notice": "Yelena Belova führt eine Gruppe von Antihelden an, die in derselben Falle sitzen und nur durch Zusammenarbeit entkommen können. Das Team, das in den Weltuntergang stürzt.",
+    "mcuImportance": "Die widerwilligen Antihelden des Franchise verweben Charaktere, die von Versagen, Schuldgefühlen und Mitschuld geprägt sind, zu einer Geschichte über die Folgen der Verdrängung statt der Verarbeitung dieser Gefühle. Florence Pughs Yelena Belova erhält endlich ihren eigenen Film – zumindest dem Namen nach – und die Dynamik des Ensembles – Menschen, die einander aus Gründen misstrauen und gezwungen sind, einander nahe zu sein – verleiht den Actionszenen eine spürbare Brisanz. Der Handlungsbogen um Bob und Sentry führt eine der konzeptionell interessantesten Figuren des Marvel Cinematic Universe (MCU) ein und behandelt Depression und Isolation deutlich einfühlsamer, als man vielleicht erwarten würde.",
+    "mcuPlacement": "Thunderbolts* spielt im Jahr 2027 und steht an Position 133 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen möchten. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken als Vorboten der folgenden Ereignisse. "
   },
 
   {
@@ -1128,11 +1128,11 @@ window.MOVIES = [
     "duration": "2h 10m",
     "source": "https://marvelwatchlist.com/movies/spider-man-brand-new-day/",
     "poster": "assets/posters/image67.webp",
-    "description": "",
+    "description": "Als Spider-Man bekämpft er in einer Welt, die ihn vergessen hat, das Verbrechen – und muss mitansehen, wie seine alten Freunde ohne ihn weiterleben. Das verändert Peter Parker, und er hat möglicherweise keine Kontrolle darüber. Doch diese Wandlung könnte auch das Einzige sein, was eine schockierende neue Bedrohung für die Stadt und seine Lieben aufhalten kann – einen mächtigen Schurken, den niemand sehen kann.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Peter bekämpft als Spider-Man in einer Welt, die ihn vergessen hat, das Verbrechen. Der Schmerz, mitanzusehen, wie seine Freunde ihr Leben weiterleben, löst eine Transformation aus, die er kaum kontrollieren kann. Eine schockierende neue Bedrohung zwingt ihn, für die Stadt und alle, die er liebt, zu kämpfen. Der letzte MCU-Film vor Doomsday. Jon Bernthal ist als Frank Castle/Punisher zu sehen. ",
+    "mcuImportance": "Der zweite Neustart der Sony-MCU-Spider-Man-Reihe führt die Identitätslöschung aus „No Way Home“ konsequent zu Ende: Peter Parker muss sein Leben neu aufbauen, ohne auf sein Erbe zurückgreifen zu können und ohne Mentor, den er ersetzen könnte. Die Prämisse von „Brand New Day“ erlaubt es dem Film, die Frage zu stellen, ob Spider-Mans Wert in der Person hinter der Maske oder in der Idee liegt, die die Maske verkörpert. Es ist ein struktureller Neustart mit echtem kreativem Potenzial, basierend auf der radikalsten kreativen Entscheidung von „No Way Home“: dass es manchmal der einzig ehrliche Schritt ist, alles hinter sich zu lassen, was man aufgebaut hat.",
+    "mcuPlacement": "Spider-Man: Brand New Day spielt im Jahr 2028 und steht an Position 137 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen wollen. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken wie eine Fortsetzung der folgenden Ereignisse."
   },
 
   {
@@ -1144,11 +1144,11 @@ window.MOVIES = [
     "duration": "6h 0m",
     "source": "https://marvelwatchlist.com/movies/visionquest-season-1/",
     "poster": "assets/posters/image68.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "description": "Mit einem Kopfgeld auf ihn ausgesetzt, muss Vision sich seiner Natur stellen und Ultrons Einfluss widerstehen, um zu überleben.",
+    "watchNote": "Schau dir zuerst WandaVision und Agatha All Along an.",
+    "notice": "Vision sucht nach seiner Identität, verfolgt von einem Kopfgeld und Ultrons Einfluss. James Spader kehrt als Ultron zurück. Die Folge schließt die WandaVision-Trilogie ab und wird im Vorfeld von Doomsday ausgestrahlt.",
+    "mcuImportance": "Die Fortsetzung von Visions Geschichte nach WandaVision erforscht, was es bedeutet, eine künstliche Person zu sein, die vollständig durch konstruierte Erinnerungen definiert wird. Paul Bettany kehrt für eine Serie zurück, die die in WandaVision offengelassenen Fragen zu Visions Erinnerung und Identität ernst nimmt. Es ist die philosophischste und ausführlichste Charakterstudie des Franchise.",
+    "mcuPlacement": "VisionQuest (Staffel 1) spielt im Jahr 2028 und steht an Position 138 von 140 in der chronologischen Reihenfolge der MCU-Geschichten. Die Staffel ist empfehlenswert – man kann sie zwar überspringen, verpasst aber etwas. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Post-Credit-Szenen jedes Films wirken in die folgenden Episoden hinein. "
   },
 
   {
@@ -1160,11 +1160,11 @@ window.MOVIES = [
     "duration": "2h 10m",
     "source": "https://marvelwatchlist.com/movies/the-fantastic-four-first-steps/",
     "poster": "assets/posters/image69.webp",
-    "description": "",
+    "description": "Vor dem lebendigen Hintergrund einer von den 1960er Jahren inspirierten, retrofuturistischen Welt ist Marvels erste Familie gezwungen, ihre Rollen als Helden mit der Stärke ihrer Familienbande in Einklang zu bringen, während sie die Erde vor einem gierigen Weltraumgott namens Galactus und seinem rätselhaften Herold Silver Surfer verteidigen.",
     "watchNote": "",
-    "notice": "",
-    "mcuImportance": "",
-    "mcuPlacement": ""
+    "notice": "Marvels erste Familie verteidigt eine retrofuturistische Erde im Stil der 1960er-Jahre gegen Galactus und den Silver Surfer. Die Fantastischen Vier werden im MCU eingeführt. Unbedingt bis zum Abspann warten, denn dort wird Doomsday vorbereitet.",
+    "mcuImportance": "Der erste Fantastic-Four-Film des MCU versetzt das Team in ein retrofuturistisches Paralleluniversum der 1960er-Jahre und orientiert sich bewusst an der Bildsprache der ursprünglichen Lee-Kirby-Comics, anstatt einen zeitgenössischen Neustart zu wagen. Pedro Pascals Reed Richards und Vanessa Kirbys Sue Storm verleihen dem Film seine emotionale Tiefe, und die historische Kulisse ermöglicht es dem Franchise, eine Version der Superheldenmythologie zu erkunden, die der MCU-Kontinuität vorausgeht. Seine Einordnung in die Chronologie – die Verbindung zu den in „Loki“ und „Multiverse of Madness“ eingeführten Multiversumssträngen – macht ihn unabhängig von seinen eigenen Qualitäten zu einem wichtigen strukturellen Kapitel.",
+    "mcuPlacement": "„Fantastic Four: Erste Schritte“ spielt im Jahr 1964 in einem anderen Universum und ist in der chronologischen Reihenfolge des MCU an Position 139 von 140. Der Film ist als „Essential“ eingestuft – ein Muss für alle, die der Haupthandlung des MCU folgen möchten. Die chronologische Reihenfolge bietet das beste Erlebnis der Charakterentwicklung: Die einzelnen Handlungsstränge führen auf natürliche Weise zu den großen Crossover-Events des Franchise, und die Szenen nach dem Abspann jedes Films leiten die Geschichte des folgenden Films weiter."
   },
 
   {
@@ -1176,9 +1176,9 @@ window.MOVIES = [
     "duration": "0h 5m",
     "source": "https://marvelwatchlist.com/movies/avengers-endgame-encore-new-scenes/",
     "poster": "assets/posters/image70.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die neuen Szenen wurden zu Avengers: Endgame Encore hinzugefügt. Sie leiten zu Avengers: Doomsday über und gehören daher hierher, direkt davor.",
+    "watchNote": "Wird zusammen mit dem Encore in Kinos gezeigt. Wenn möglich, sehen Sie sich den Encore nach Brand New Day an.",
+    "notice": "Dies ist eine 5-minütige Zugabe von Avengers: Endgame , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Zugabe auch, und nichts weiter.",
     "mcuImportance": "",
     "mcuPlacement": ""
   },
@@ -1192,9 +1192,9 @@ window.MOVIES = [
     "duration": "0h 3m",
     "source": "https://marvelwatchlist.com/movies/thunderbolts-post-credits-scene/",
     "poster": "assets/posters/image71.webp",
-    "description": "",
-    "watchNote": "",
-    "notice": "",
+    "description": "Die Szene nach dem Abspann von Thunderbolts*. Sie spielt kurz vor Doomsday, also schaut sie euch dann an.",
+    "watchNote": "Achtung nach Thunderbolts*.",
+    "notice": "Dies sind 3 Minuten Thunderbolts* , daher gibt es keine eigene Watchlist: Was der Film braucht, braucht diese Aufnahme, und nichts weiter.",
     "mcuImportance": "",
     "mcuPlacement": ""
   }
